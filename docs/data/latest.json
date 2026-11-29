@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:26:54.382200+00:00",
+  "generated_at": "2026-11-29T17:31:11.447441+00:00",
   "channels": [
     {
       "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
@@ -56,8 +56,170 @@
   ],
   "videos": [
     {
+      "video_id": "-MO4FbTb-O0",
+      "title": "삼성전자 하이닉스 그리고 함께 상승하는 공포지수 / 하락은 아직 끝나지 않았다   [11/29 일요일 부티플 실시간 증시 라이브]",
+      "source_url": "https://www.youtube.com/watch?v=-MO4FbTb-O0",
+      "thumbnail_url": "https://i2.ytimg.com/vi/-MO4FbTb-O0/hqdefault.jpg",
+      "published_at": "2026-11-29T15:52:08+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "stocks",
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "VzKdzz9woqQ",
+      "title": "AI의 한계일까? AI를 이해하지 못하는 인간의 한계일까?",
+      "source_url": "https://www.youtube.com/watch?v=VzKdzz9woqQ",
+      "thumbnail_url": "https://i3.ytimg.com/vi/VzKdzz9woqQ/hqdefault.jpg",
+      "published_at": "2026-11-29T15:02:41+00:00",
+      "channel_name": "이효석아카데미",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "9UEfJ68VF6c",
+      "title": "삼성전자 하이닉스 그리고 함께 상승하는 공포지수 / 하락은 아직 끝나지 않았다   [11/29 일요일 부티플 실시간 증시 라이브]",
+      "source_url": "https://www.youtube.com/watch?v=9UEfJ68VF6c",
+      "thumbnail_url": "https://i2.ytimg.com/vi/9UEfJ68VF6c/hqdefault.jpg",
+      "published_at": "2026-11-29T14:45:29+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "stocks",
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "PiFItGBl4ek",
+      "title": "현금으로 '이 주식' 사 모으세요, 결국 제약·바이오 황제주가 된다 (고태훈 본부장)",
+      "source_url": "https://www.youtube.com/watch?v=PiFItGBl4ek",
+      "thumbnail_url": "https://i1.ytimg.com/vi/PiFItGBl4ek/hqdefault.jpg",
+      "published_at": "2026-11-29T12:30:24+00:00",
+      "channel_name": "김작가 TV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "4-J1VHfxGWE",
+      "title": "지금부터 '이 주식' 모아가라, 결국 압도적인 황제주 된다 (고태훈 본부장)",
+      "source_url": "https://www.youtube.com/watch?v=4-J1VHfxGWE",
+      "thumbnail_url": "https://i1.ytimg.com/vi/4-J1VHfxGWE/hqdefault.jpg",
+      "published_at": "2026-11-29T11:45:30+00:00",
+      "channel_name": "김작가 TV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "HvwuEIN2Duo",
+      "title": "반도체 초호황 끝이 너무 무섭다, 2000년, 2008년 소름돋게 똑같다 (이현훈 교수)",
+      "source_url": "https://www.youtube.com/watch?v=HvwuEIN2Duo",
+      "thumbnail_url": "https://i1.ytimg.com/vi/HvwuEIN2Duo/hqdefault.jpg",
+      "published_at": "2026-11-29T11:15:37+00:00",
+      "channel_name": "김작가 TV",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "xMtahFhl6Fk",
+      "title": "이란 돈줄 싹다 끊겼다 초토화된 혁명수비대 상황 | 김대영 군사평론가 1부",
+      "source_url": "https://www.youtube.com/watch?v=xMtahFhl6Fk",
+      "thumbnail_url": "https://i1.ytimg.com/vi/xMtahFhl6Fk/hqdefault.jpg",
+      "published_at": "2026-11-29T10:00:31+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "Gj1TOKAvL4s",
+      "title": "삼성전자, SK하이닉스 정말 무서울 겁니다, 앞으로 급등할 때마다 파세요 (남석관 회장 풀버전)",
+      "source_url": "https://www.youtube.com/watch?v=Gj1TOKAvL4s",
+      "thumbnail_url": "https://i4.ytimg.com/vi/Gj1TOKAvL4s/hqdefault.jpg",
+      "published_at": "2026-11-29T08:45:32+00:00",
+      "channel_name": "김작가 TV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
       "video_id": "pOR6TbDirAw",
-      "title": "트럼프 다음 목표 한국 전쟁? 초비상 걸린 북한 현재 상황 | 김민석 특파원 3부",
+      "title": "“지상전 준비 중” 주한미군 사령관 폭탄 선언 초비상 걸린 중국 북한 상황 | 김민석 특파원 3부",
       "source_url": "https://www.youtube.com/watch?v=pOR6TbDirAw",
       "thumbnail_url": "https://i1.ytimg.com/vi/pOR6TbDirAw/hqdefault.jpg",
       "published_at": "2026-11-29T08:00:24+00:00",
@@ -143,7 +305,7 @@
     },
     {
       "video_id": "ddMUNz3OIMo",
-      "title": "한국에 살려달라 난리났다. 초비상 걸린 평양 상황｜이춘근 박사, 이영종 센터장, 김주성 탈북작가 특집",
+      "title": "북한 붕괴 머지 않았다. 쿠데타로 난리난 평양 상황｜이춘근 박사, 이영종 센터장, 김주성 탈북작가 특집",
       "source_url": "https://www.youtube.com/watch?v=ddMUNz3OIMo",
       "thumbnail_url": "https://i1.ytimg.com/vi/ddMUNz3OIMo/hqdefault.jpg",
       "published_at": "2026-11-29T06:00:16+00:00",
@@ -466,7 +628,7 @@
     },
     {
       "video_id": "TXdtrB1GSOM",
-      "title": "주한미군 전진배치 완료. 중국 북한 발칵 뒤집혔다｜이춘근 박사, 조용근 장군, 김정호 교수 특집",
+      "title": "“한국 전쟁 종결” 결국 드러난 트럼프 큰 그림. 평양 내부 아수라장 됐다｜이춘근 박사, 조용근 장군, 김정호 교수 특집",
       "source_url": "https://www.youtube.com/watch?v=TXdtrB1GSOM",
       "thumbnail_url": "https://i1.ytimg.com/vi/TXdtrB1GSOM/hqdefault.jpg",
       "published_at": "2026-11-28T06:00:36+00:00",
@@ -712,25 +874,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "ZGd-TfKGhxE",
-      "title": "미친듯이 폭락하는 주식시장, '이 2개 주식' 반드시 모아가세요 (전업투자자 김종봉)",
-      "source_url": "https://www.youtube.com/watch?v=ZGd-TfKGhxE",
-      "thumbnail_url": "https://i3.ytimg.com/vi/ZGd-TfKGhxE/hqdefault.jpg",
-      "published_at": "2026-11-27T11:00:04+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "2oQ4qNnfng8",
       "title": "첨단 무기에 참교육 당한 아이티 갱단",
       "source_url": "https://www.youtube.com/watch?v=2oQ4qNnfng8",
@@ -845,44 +988,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "gt4wmEpL7VM",
-      "title": "\"진짜 억울한 일 생깁니다\" 앞으로 연금 반토막 난다? 설마설마 했던 개편안 통과됐어요 | 김윤로 대표 1부 #김경필 #돈쭐남",
-      "source_url": "https://www.youtube.com/watch?v=gt4wmEpL7VM",
-      "thumbnail_url": "https://i4.ytimg.com/vi/gt4wmEpL7VM/hqdefault.jpg",
-      "published_at": "2026-11-27T09:30:09+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "s616_igCIqs",
-      "title": "테슬라, 스페이스X 단 1주라도 있다면, 반드시 '이렇게' 하세요 (고태훈 본부장)",
-      "source_url": "https://www.youtube.com/watch?v=s616_igCIqs",
-      "thumbnail_url": "https://i4.ytimg.com/vi/s616_igCIqs/hqdefault.jpg",
-      "published_at": "2026-11-27T09:30:01+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "vzzM6xLK8B8",
       "title": "추가 반등 기대에도 방심할 수 없는 증시…AI 신용 리스크와 12월 투자전략ㅣ홍선애, 장우진 금시공 대표 [여의도 인사이트]",
       "source_url": "https://www.youtube.com/watch?v=vzzM6xLK8B8",
@@ -921,44 +1026,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "mjKeUIQZ5Es",
-      "title": "\"통장에 이 3글자 꼭 써라\" 매달 자녀 용돈 이렇게 주세요. 국세청도 절대 몰라요 | 이성호 세무사 3부 #증여세",
-      "source_url": "https://www.youtube.com/watch?v=mjKeUIQZ5Es",
-      "thumbnail_url": "https://i2.ytimg.com/vi/mjKeUIQZ5Es/hqdefault.jpg",
-      "published_at": "2026-11-27T08:30:12+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "6kcsfrhbkQQ",
-      "title": "러시아 뜻밖의 충격 발언 전세계가 발칵 뒤집힌다 | 김대영 군사평론가 2부",
-      "source_url": "https://www.youtube.com/watch?v=6kcsfrhbkQQ",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6kcsfrhbkQQ/hqdefault.jpg",
-      "published_at": "2026-11-27T08:30:07+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "Kc6Nssp8c88",
       "title": "[11월 27일 마감시황] 외국인 숏커버링이 불러온 반등? 단기 바닥 신호에도 추세 반등을 확신할 수 없는 이유ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
       "source_url": "https://www.youtube.com/watch?v=Kc6Nssp8c88",
@@ -976,25 +1043,6 @@
       ],
       "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
       "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "XXCvO11ZCno",
-      "title": "6년 동안 기다린 폭락장입니다, 지금부터 무조건 모아라 (전업투자자 김종봉)",
-      "source_url": "https://www.youtube.com/watch?v=XXCvO11ZCno",
-      "thumbnail_url": "https://i1.ytimg.com/vi/XXCvO11ZCno/hqdefault.jpg",
-      "published_at": "2026-11-27T08:07:19+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "l5FvU88D4IQ",
@@ -1038,25 +1086,6 @@
       ],
       "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
       "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Jm8OLVCvJI4",
-      "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 제 생각을 솔직히 말씀드리죠 (고태훈 본부장)",
-      "source_url": "https://www.youtube.com/watch?v=Jm8OLVCvJI4",
-      "thumbnail_url": "https://i3.ytimg.com/vi/Jm8OLVCvJI4/hqdefault.jpg",
-      "published_at": "2026-11-26T12:00:00+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "glG__Zh1woE",
@@ -1328,25 +1357,6 @@
       ],
       "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "oeiPElr_D78",
-      "title": "테슬라식 휴머노이드는 정답일까?... 미국 로봇 연구자들이 바퀴 달린 로봇이 더 안전하고 효율적이라고 하는 이유 | 서민교 센트럴플로리다대학교 교수",
-      "source_url": "https://www.youtube.com/watch?v=oeiPElr_D78",
-      "thumbnail_url": "https://i4.ytimg.com/vi/oeiPElr_D78/hqdefault.jpg",
-      "published_at": "2026-11-23T08:30:05+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "PRNldZmsNHM",

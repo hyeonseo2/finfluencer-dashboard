@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:42:26.479972+00:00",
+  "generated_at": "2026-12-03T09:59:51.247522+00:00",
   "channels": [
     {
       "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
@@ -45,6 +45,7 @@
     }
   ],
   "topics": [
+    "bonds",
     "commodities",
     "crypto",
     "etf",
@@ -55,8 +56,847 @@
   ],
   "videos": [
     {
+      "video_id": "nAyu8jLR464",
+      "title": "[속보효] 빅테크가 동시에 움직였다. PQC암호, AI시대의 Y2K인가?",
+      "source_url": "https://www.youtube.com/watch?v=nAyu8jLR464",
+      "thumbnail_url": "https://i3.ytimg.com/vi/nAyu8jLR464/hqdefault.jpg",
+      "published_at": "2026-12-03T09:51:54+00:00",
+      "channel_name": "이효석아카데미",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "CpRXnCRrgro",
+      "title": "\"2억이면 154만, 3억이면 231만\" 그냥 좀 외우세요. 퇴직금 1억 = 평생 월급 입니다 | 인생업 작가 3부 #돈쭐남 #김경필",
+      "source_url": "https://www.youtube.com/watch?v=CpRXnCRrgro",
+      "thumbnail_url": "https://i4.ytimg.com/vi/CpRXnCRrgro/hqdefault.jpg",
+      "published_at": "2026-12-03T09:30:16+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "kao599rH_ZY",
+      "title": "이란 대통령 “돈 다 썼다” 초토화된 혁명수비대 상황 | 김민석 특파원 1부",
+      "source_url": "https://www.youtube.com/watch?v=kao599rH_ZY",
+      "thumbnail_url": "https://i4.ytimg.com/vi/kao599rH_ZY/hqdefault.jpg",
+      "published_at": "2026-12-03T09:30:05+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "IaW_er5qTUE",
+      "title": "[12월 3일 마감시황] 삼성전자·SK하이닉스 추세 전환 신호 포착! 12월 마이크론 실적이 추가 상승의 열쇠인 이유ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
+      "source_url": "https://www.youtube.com/watch?v=IaW_er5qTUE",
+      "thumbnail_url": "https://i2.ytimg.com/vi/IaW_er5qTUE/hqdefault.jpg",
+      "published_at": "2026-12-03T08:58:06+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "0K0pXcn9cOw",
+      "title": "\"결국 강남 집주인들 항복 선언\" 550건 매물 폭탄 떨어졌다. 세제개편안 결국 확정됐습니다. 1주택자 세금 이만큼 낸다 | 유찬영 세무사 1부 #돈쭐남 #김경필",
+      "source_url": "https://www.youtube.com/watch?v=0K0pXcn9cOw",
+      "thumbnail_url": "https://i1.ytimg.com/vi/0K0pXcn9cOw/hqdefault.jpg",
+      "published_at": "2026-12-03T08:30:23+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "vOT8eSUcido",
+      "title": "코스피 7500 충격 전망 한국증시 ‘이렇게’ 될 겁니다 | 이권희 대표 1부 #김선형 대표",
+      "source_url": "https://www.youtube.com/watch?v=vOT8eSUcido",
+      "thumbnail_url": "https://i3.ytimg.com/vi/vOT8eSUcido/hqdefault.jpg",
+      "published_at": "2026-12-03T08:30:13+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "nE7ZeWqz1HU",
+      "title": "주식시장은 버티기 힘든데 미국 경제는 괜찮다… 연준이 시장의 바람대로 움직이기 어려운 이유ㅣ김준영 iM증권 연구원 [풀영상]",
+      "source_url": "https://www.youtube.com/watch?v=nE7ZeWqz1HU",
+      "thumbnail_url": "https://i3.ytimg.com/vi/nE7ZeWqz1HU/hqdefault.jpg",
+      "published_at": "2026-12-03T08:13:57+00:00",
+      "channel_name": "이효석아카데미",
+      "topics": [
+        "stocks",
+        "commodities",
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        },
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "7ub8nHf8SYQ",
+      "title": "반도체 대상승장 오면, 여기부터 오른다 | 문서진 시너지인사이트랩 대표 [더블 체크]",
+      "source_url": "https://www.youtube.com/shorts/7ub8nHf8SYQ",
+      "thumbnail_url": "https://i4.ytimg.com/vi/7ub8nHf8SYQ/hqdefault.jpg",
+      "published_at": "2026-12-03T08:10:34+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "hvKpg4pi8xA",
+      "title": "“리알화 휴지조각행” 이란 사실상 국가부도 상태. 돈 없어서 전쟁도 못한다 | 조한범 박사 1부",
+      "source_url": "https://www.youtube.com/watch?v=hvKpg4pi8xA",
+      "thumbnail_url": "https://i1.ytimg.com/vi/hvKpg4pi8xA/hqdefault.jpg",
+      "published_at": "2026-12-03T07:30:13+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "A6kwvEu9Uwg",
+      "title": "\"정말 열받네요\" 국민연금 -202조 증발의 진실, 살다살다 이런 발표는 처음이다 #돈쭐남 #김경필",
+      "source_url": "https://www.youtube.com/watch?v=A6kwvEu9Uwg",
+      "thumbnail_url": "https://i2.ytimg.com/vi/A6kwvEu9Uwg/hqdefault.jpg",
+      "published_at": "2026-12-03T07:18:26+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "kSoCxtVUdkQ",
+      "title": "흔들리는 장세 대처법! 현금 쥐고 조정 시 노려야 할 핵심 섹터 총정리ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
+      "source_url": "https://www.youtube.com/watch?v=kSoCxtVUdkQ",
+      "thumbnail_url": "https://i4.ytimg.com/vi/kSoCxtVUdkQ/hqdefault.jpg",
+      "published_at": "2026-12-03T06:55:48+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "Skrq08miW8M",
+      "title": "[세제개편 특집] 강남 이틀 새 눈물의 급매 쏟아졌다. 2027년 부동산 시장 초토화 된다 | 이성호 세무사",
+      "source_url": "https://www.youtube.com/watch?v=Skrq08miW8M",
+      "thumbnail_url": "https://i4.ytimg.com/vi/Skrq08miW8M/hqdefault.jpg",
+      "published_at": "2026-12-03T06:36:38+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "real_estate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "real_estate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "cTVXFrILkXs",
+      "title": "삼전닉스가 받쳐주는 시장, 글로벌 이슈와 거래량 속 손바뀜에 주목해야 하는 이유ㅣ권다영, 민재기 KB증권 PRIME CLUB 팀장 [2시 마켓워치]",
+      "source_url": "https://www.youtube.com/watch?v=cTVXFrILkXs",
+      "thumbnail_url": "https://i4.ytimg.com/vi/cTVXFrILkXs/hqdefault.jpg",
+      "published_at": "2026-12-03T06:33:03+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "HptiQWNWugQ",
+      "title": "삼전닉스 충격 전망 ‘이 가격‘에는 무조건 사라 | 박진희 부장 2부",
+      "source_url": "https://www.youtube.com/watch?v=HptiQWNWugQ",
+      "thumbnail_url": "https://i1.ytimg.com/vi/HptiQWNWugQ/hqdefault.jpg",
+      "published_at": "2026-12-03T06:30:17+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "Z5oTKQm4XuU",
+      "title": "삼성전자, SK하이닉스 지금 그냥 이렇게 하세요 #박세익 #삼성전자",
+      "source_url": "https://www.youtube.com/shorts/Z5oTKQm4XuU",
+      "thumbnail_url": "https://i3.ytimg.com/vi/Z5oTKQm4XuU/hqdefault.jpg",
+      "published_at": "2026-12-03T05:26:35+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "stocks",
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "rI_wStARhW4",
+      "title": "똘똘한 한 채 시대 끝났다? #송희구 #김경필 #돈쭐남",
+      "source_url": "https://www.youtube.com/shorts/rI_wStARhW4",
+      "thumbnail_url": "https://i3.ytimg.com/vi/rI_wStARhW4/hqdefault.jpg",
+      "published_at": "2026-12-03T04:52:11+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "X3FAyWwE3_4",
+      "title": "양시장 3%대 강세! 삼성전자 20만원 회복…젠슨 황 청문회 앞두고 점검할 투자 전략ㅣ명민준, 박가영, 이지환 [주린이 구조대]",
+      "source_url": "https://www.youtube.com/watch?v=X3FAyWwE3_4",
+      "thumbnail_url": "https://i1.ytimg.com/vi/X3FAyWwE3_4/hqdefault.jpg",
+      "published_at": "2026-12-03T04:11:33+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "f88wokCZjQc",
+      "title": "분배금 많이 주는데 대부분이 비과세인 ETF #백승호작가 #김경필 #돈쭐남",
+      "source_url": "https://www.youtube.com/shorts/f88wokCZjQc",
+      "thumbnail_url": "https://i3.ytimg.com/vi/f88wokCZjQc/hqdefault.jpg",
+      "published_at": "2026-12-03T03:46:08+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "commodities",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "7yTTv6p-c3E",
+      "title": "근본있는 ETF 투자 시작은 이걸로 하세요 #타민더마켓 #김경필 #돈쭐남",
+      "source_url": "https://www.youtube.com/shorts/7yTTv6p-c3E",
+      "thumbnail_url": "https://i4.ytimg.com/vi/7yTTv6p-c3E/hqdefault.jpg",
+      "published_at": "2026-12-03T03:46:05+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "commodities",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "77DLEV-fsXE",
+      "title": "따박따박 생활금 꽂히는 ETF 은퇴 전부터 담아두세요 #김양수대표 #김경필 #돈쭐남",
+      "source_url": "https://www.youtube.com/shorts/77DLEV-fsXE",
+      "thumbnail_url": "https://i4.ytimg.com/vi/77DLEV-fsXE/hqdefault.jpg",
+      "published_at": "2026-12-03T03:46:02+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "commodities",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "0IKhuXBTkk8",
+      "title": "금리 오를 땐 안정적인 이 ETF 주목하세요 #김양수대표 #김경필 #돈쭐남",
+      "source_url": "https://www.youtube.com/shorts/0IKhuXBTkk8",
+      "thumbnail_url": "https://i1.ytimg.com/vi/0IKhuXBTkk8/hqdefault.jpg",
+      "published_at": "2026-12-03T03:45:59+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "etf",
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        },
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "EBkchn3_qKw",
+      "title": "하락장도 두렵지 않습니다 안전자산 포트폴리오 만드세요 #김양수대표 #김경필 #돈쭐남",
+      "source_url": "https://www.youtube.com/shorts/EBkchn3_qKw",
+      "thumbnail_url": "https://i2.ytimg.com/vi/EBkchn3_qKw/hqdefault.jpg",
+      "published_at": "2026-12-03T03:45:55+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "vAAbnhPjVT8",
+      "title": "안정적으로 투자하고 싶다면 이 ETF 담아가세요 #김양수대표 #김경필 #돈쭐남",
+      "source_url": "https://www.youtube.com/shorts/vAAbnhPjVT8",
+      "thumbnail_url": "https://i3.ytimg.com/vi/vAAbnhPjVT8/hqdefault.jpg",
+      "published_at": "2026-12-03T03:45:51+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "hdNG9YXXuiQ",
+      "title": "AI가 돈 굴리는 시대 온다…변동성 장세 속 살아남을 투자 전략은? | 서동주, 김동환, 김준우 쟁글 대표 [크립토 PLUS]",
+      "source_url": "https://www.youtube.com/watch?v=hdNG9YXXuiQ",
+      "thumbnail_url": "https://i1.ytimg.com/vi/hdNG9YXXuiQ/hqdefault.jpg",
+      "published_at": "2026-12-03T03:17:12+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "wKDsZFm79Rw",
+      "title": "[26.12.3 오전 방송 전체보기] AI·반도체 숨고르기 속 뉴욕증시 업종 순환매...헬스케어·에너지 강세",
+      "source_url": "https://www.youtube.com/watch?v=wKDsZFm79Rw",
+      "thumbnail_url": "https://i4.ytimg.com/vi/wKDsZFm79Rw/hqdefault.jpg",
+      "published_at": "2026-12-03T03:14:30+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "4vvQqbY4tsA",
+      "title": "비트코인 숏 포지션 감소의 함정…반등 신호로 보기 어려운 이유는? | 서동주, 김동환, 박현영 뉴스1 기자 [크립토 PLUS]",
+      "source_url": "https://www.youtube.com/watch?v=4vvQqbY4tsA",
+      "thumbnail_url": "https://i1.ytimg.com/vi/4vvQqbY4tsA/hqdefault.jpg",
+      "published_at": "2026-12-03T03:02:41+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "crypto"
+      ],
+      "topic_stances": [
+        {
+          "topic": "crypto",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "YKec740Smnc",
+      "title": "미국 증시 흔들릴 때 주목해야 할 ‘이 ETF’ #민재기",
+      "source_url": "https://www.youtube.com/shorts/YKec740Smnc",
+      "thumbnail_url": "https://i2.ytimg.com/vi/YKec740Smnc/hqdefault.jpg",
+      "published_at": "2026-12-03T03:00:06+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "stocks",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "U33NXWKvYno",
+      "title": "증시 분위기 바뀌었다...국내 증시 상승세 이어질 조건은? | 오기석 REX 파이낸셜 아시아 대표 [아침N투자]",
+      "source_url": "https://www.youtube.com/watch?v=U33NXWKvYno",
+      "thumbnail_url": "https://i2.ytimg.com/vi/U33NXWKvYno/hqdefault.jpg",
+      "published_at": "2026-12-03T02:19:19+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "stocks",
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "gOz9KJiJ6xI",
+      "title": "AI 투자 다시 불붙었다! 2027년 주목해야 할 ETF와 투자 전략은? | 차진호 NH투자증권 부장, 박현지 NH투자증권 과장 [아침N투자]",
+      "source_url": "https://www.youtube.com/watch?v=gOz9KJiJ6xI",
+      "thumbnail_url": "https://i4.ytimg.com/vi/gOz9KJiJ6xI/hqdefault.jpg",
+      "published_at": "2026-12-03T02:07:02+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "commodities",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "C8mJOEtGo2w",
+      "title": "지금까지 버텼다면, 더 기다릴만 하다  | 신지연 하나증권 일산지점 PB [더블 크루]",
+      "source_url": "https://www.youtube.com/watch?v=C8mJOEtGo2w",
+      "thumbnail_url": "https://i4.ytimg.com/vi/C8mJOEtGo2w/hqdefault.jpg",
+      "published_at": "2026-12-03T01:49:25+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "N1Sd1hInVV4",
+      "title": "\"처음보는 이익률 올 겁니다\" 반도체 소부장은 웃고 있다 | 김민경 하나증권 리서치센터 선임연구원 [더블 업]",
+      "source_url": "https://www.youtube.com/watch?v=N1Sd1hInVV4",
+      "thumbnail_url": "https://i3.ytimg.com/vi/N1Sd1hInVV4/hqdefault.jpg",
+      "published_at": "2026-12-03T01:37:19+00:00",
+      "channel_name": "삼프로TV 3PROTV",
+      "topics": [
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "HGsxuCSyYV4",
+      "title": "다시 넘은 미국국채5% 또 다시 하락하나? 삼성전자 하이닉스 대응은?  [12/2 부티플 실시간 증시 라이브]",
+      "source_url": "https://www.youtube.com/watch?v=HGsxuCSyYV4",
+      "thumbnail_url": "https://i1.ytimg.com/vi/HGsxuCSyYV4/hqdefault.jpg",
+      "published_at": "2026-12-02T15:06:32+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "stocks",
+        "commodities",
+        "bonds"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        },
+        {
+          "topic": "bonds",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "Q1CYq6iOcKI",
+      "title": "워렌 버핏 옹이 남긴 말",
+      "source_url": "https://www.youtube.com/shorts/Q1CYq6iOcKI",
+      "thumbnail_url": "https://i2.ytimg.com/vi/Q1CYq6iOcKI/hqdefault.jpg",
+      "published_at": "2026-12-02T12:53:34+00:00",
+      "channel_name": "슈카월드",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "M7PCOc7Tw14",
+      "title": "연말·연초까지 투자하신다면 이건 꼭 보셔야 합니다...FOMC·앤트로픽 매출·젠슨황 세 가지로 그려본 내년 초까지의 시나리오",
+      "source_url": "https://www.youtube.com/watch?v=M7PCOc7Tw14",
+      "thumbnail_url": "https://i2.ytimg.com/vi/M7PCOc7Tw14/hqdefault.jpg",
+      "published_at": "2026-12-02T11:11:13+00:00",
+      "channel_name": "이효석아카데미",
+      "topics": [
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "BYCFw71x6UU",
+      "title": "놓치기 전에 꼭 봐야할 영상입니다. 내년 투자 전략이 모두 담겨있습니다 | 박세익, 백찬규 | 주식프리미어리그",
+      "source_url": "https://www.youtube.com/watch?v=BYCFw71x6UU",
+      "thumbnail_url": "https://i3.ytimg.com/vi/BYCFw71x6UU/hqdefault.jpg",
+      "published_at": "2026-12-02T11:00:23+00:00",
+      "channel_name": "김작가 TV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "70q-2i1ddvc",
+      "title": "베트남 경제 폭망설? 내부 상황 이렇습니다｜고영경 박사, 안유화 교수, 장준영 교수 특집",
+      "source_url": "https://www.youtube.com/watch?v=70q-2i1ddvc",
+      "thumbnail_url": "https://i4.ytimg.com/vi/70q-2i1ddvc/hqdefault.jpg",
+      "published_at": "2026-12-02T10:30:37+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "ShfCsOwCeYo",
+      "title": "2차전지 대장주 바뀌었다, 맘 편히 '이 주식' 사세요 (이안나 부센터장)",
+      "source_url": "https://www.youtube.com/watch?v=ShfCsOwCeYo",
+      "thumbnail_url": "https://i4.ytimg.com/vi/ShfCsOwCeYo/hqdefault.jpg",
+      "published_at": "2026-12-02T10:30:18+00:00",
+      "channel_name": "김작가 TV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "na5UR1_HQ-c",
+      "title": "전 세계 모든 AI가 달려들었지만, 풀리지 않은 문제",
+      "source_url": "https://www.youtube.com/watch?v=na5UR1_HQ-c",
+      "thumbnail_url": "https://i3.ytimg.com/vi/na5UR1_HQ-c/hqdefault.jpg",
+      "published_at": "2026-12-02T10:17:14+00:00",
+      "channel_name": "슈카월드",
+      "topics": [
+        "commodities"
+      ],
+      "topic_stances": [
+        {
+          "topic": "commodities",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "44oqwlOVOvw",
+      "title": "2차전지 대장주 완전 바뀌었다, '이 주식' 정말 돈을 쓸어담는다 (이안나 부센터장)",
+      "source_url": "https://www.youtube.com/watch?v=44oqwlOVOvw",
+      "thumbnail_url": "https://i1.ytimg.com/vi/44oqwlOVOvw/hqdefault.jpg",
+      "published_at": "2026-12-02T09:53:43+00:00",
+      "channel_name": "김작가 TV",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "pjYVVm3YIgg",
+      "title": "“폴란드 프랑스 기습 출격” 러시아군 초비상 걸렸다 | 김민석 특파원 풀버전 1",
+      "source_url": "https://www.youtube.com/watch?v=pjYVVm3YIgg",
+      "thumbnail_url": "https://i1.ytimg.com/vi/pjYVVm3YIgg/hqdefault.jpg",
+      "published_at": "2026-12-02T09:30:18+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "O4KsbDftF_0",
+      "title": "몽골이 14억 중국 버리고 5천만 한국 택한 진짜 이유 | 김장구 교수 2부",
+      "source_url": "https://www.youtube.com/watch?v=O4KsbDftF_0",
+      "thumbnail_url": "https://i4.ytimg.com/vi/O4KsbDftF_0/hqdefault.jpg",
+      "published_at": "2026-12-02T08:30:03+00:00",
+      "channel_name": "달란트투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
       "video_id": "DC7am4-_40o",
-      "title": "주요 도시 싹다 초토화 됐다. 아수라장 된 러우전쟁 실황 | 류한수 교수 1부",
+      "title": "개전 이후 최악의 대참사 러시아 내부 초비상 걸렸다 | 류한수 교수 1부",
       "source_url": "https://www.youtube.com/watch?v=DC7am4-_40o",
       "thumbnail_url": "https://i1.ytimg.com/vi/DC7am4-_40o/hqdefault.jpg",
       "published_at": "2026-12-02T07:30:18+00:00",
@@ -72,63 +912,6 @@
       ],
       "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
       "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "XdezCLW9Pxk",
-      "title": "\"SCHD 이거 왜 해요?\" 폭락 오든말든 사 모으세요. 매달 따박따박 현금 꽂힙니다 | 인생업 작가 1부 #김경필 #돈쭐남",
-      "source_url": "https://www.youtube.com/watch?v=XdezCLW9Pxk",
-      "thumbnail_url": "https://i1.ytimg.com/vi/XdezCLW9Pxk/hqdefault.jpg",
-      "published_at": "2026-12-02T07:00:15+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "KhzozImgnH4",
-      "title": "\"7,500은 간다, 그러나 전고점은 못 간다\" | 문서진 타이탄파트너스 대표 [더블 체크]",
-      "source_url": "https://www.youtube.com/shorts/KhzozImgnH4",
-      "thumbnail_url": "https://i4.ytimg.com/vi/KhzozImgnH4/hqdefault.jpg",
-      "published_at": "2026-12-02T06:54:49+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Kx5xvhXosKc",
-      "title": "AI 데이터센터 어디에 짓든 무조건 먼저 깐다! 전선 3사 완벽 비교와 매수 타이밍ㅣ권다영, 김태성 아이에셋 본부장 [2시 마켓워치]",
-      "source_url": "https://www.youtube.com/watch?v=Kx5xvhXosKc",
-      "thumbnail_url": "https://i4.ytimg.com/vi/Kx5xvhXosKc/hqdefault.jpg",
-      "published_at": "2026-12-02T06:41:34+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "8p_aTg3v_sE",
@@ -150,254 +933,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "m5GRXv5HIv8",
-      "title": "지수는 5,300인데 내 계좌만 조용하다면? 연말 랠리 탑승할 주도주 교체매매 전략ㅣ권다영, 이지환 오로라투자자문 대표 [2시 마켓워치]",
-      "source_url": "https://www.youtube.com/watch?v=m5GRXv5HIv8",
-      "thumbnail_url": "https://i2.ytimg.com/vi/m5GRXv5HIv8/hqdefault.jpg",
-      "published_at": "2026-12-02T06:04:00+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Bg7JAIne8Ao",
-      "title": "[특집] \"시장은 이미 도박판이다?\" 오늘부터 붕괴 시작된다. 워런버핏 생전 마지막 경고 | 포메뽀꼬, 이다훈 대표, 타민더마켓",
-      "source_url": "https://www.youtube.com/watch?v=Bg7JAIne8Ao",
-      "thumbnail_url": "https://i3.ytimg.com/vi/Bg7JAIne8Ao/hqdefault.jpg",
-      "published_at": "2026-12-02T05:39:42+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "0n-IQCxikj0",
-      "title": "산타 랠리의 정체와 자사주 매입의 힘! 연말 증시와 투자 전략ㅣ홍선애, 박승영 한화투자증권 PLUS자산전략팀장 [여의도 인사이트]",
-      "source_url": "https://www.youtube.com/watch?v=0n-IQCxikj0",
-      "thumbnail_url": "https://i1.ytimg.com/vi/0n-IQCxikj0/hqdefault.jpg",
-      "published_at": "2026-12-02T04:07:16+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "GMdLLbhFQds",
-      "title": "코인 거래소가 주식시장으로 간다! 토큰화 주식의 시대 | 서동주, 김동환, 최윤영 한화투자증권 팀장 [크립토 PLUS]",
-      "source_url": "https://www.youtube.com/watch?v=GMdLLbhFQds",
-      "thumbnail_url": "https://i4.ytimg.com/vi/GMdLLbhFQds/hqdefault.jpg",
-      "published_at": "2026-12-02T03:22:31+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "stocks",
-        "crypto"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "T2kt6QXmsZ8",
-      "title": "비트코인 보안에 빨간불? 이더리움까지 긴장하는 이유 | 서동주, 김동환, 박상혁 디지털애셋 편집장 [크립토 PLUS]",
-      "source_url": "https://www.youtube.com/watch?v=T2kt6QXmsZ8",
-      "thumbnail_url": "https://i1.ytimg.com/vi/T2kt6QXmsZ8/hqdefault.jpg",
-      "published_at": "2026-12-02T03:20:28+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "crypto"
-      ],
-      "topic_stances": [
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "LCG7K8yqIKU",
-      "title": "[26.12.2 오전 방송 전체보기] 유가·금리 급등 부담 속 뉴욕증시 3거래일째 상승...AI·반도체주 주도 강세",
-      "source_url": "https://www.youtube.com/watch?v=LCG7K8yqIKU",
-      "thumbnail_url": "https://i1.ytimg.com/vi/LCG7K8yqIKU/hqdefault.jpg",
-      "published_at": "2026-12-02T03:14:50+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "stocks",
-        "commodities",
-        "interest_rate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        },
-        {
-          "topic": "interest_rate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "WLzF6eTUq5Q",
-      "title": "코스닥 드디어 반등 시작?...2027년 주도할 유망 중소형주는? | 백준기 NH투자증권 리서치센터 차장 [아침N투자]",
-      "source_url": "https://www.youtube.com/watch?v=WLzF6eTUq5Q",
-      "thumbnail_url": "https://i4.ytimg.com/vi/WLzF6eTUq5Q/hqdefault.jpg",
-      "published_at": "2026-12-02T02:58:40+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "juZhnxioJYc",
-      "title": "2027 주도주 '이것' 입니다ㅣ김응수 하나증권 대전법조WM라운지 PB [더블 크루]",
-      "source_url": "https://www.youtube.com/watch?v=juZhnxioJYc",
-      "thumbnail_url": "https://i3.ytimg.com/vi/juZhnxioJYc/hqdefault.jpg",
-      "published_at": "2026-12-02T02:52:11+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "gOI4G3UoN5M",
-      "title": "데이터센터 이슈, 반도체 못 꺾는 이유ㅣ박준영 한반도 반도체 대표 [더블 업]",
-      "source_url": "https://www.youtube.com/watch?v=gOI4G3UoN5M",
-      "thumbnail_url": "https://i4.ytimg.com/vi/gOI4G3UoN5M/hqdefault.jpg",
-      "published_at": "2026-12-02T02:35:35+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "m-ykIqKoCHM",
-      "title": "\"이번 상승은 다른 때와 다르다\" 왜 7,500이냐면...! | 문서진 타이탄파트너스 대표 [더블 체크]",
-      "source_url": "https://www.youtube.com/watch?v=m-ykIqKoCHM",
-      "thumbnail_url": "https://i2.ytimg.com/vi/m-ykIqKoCHM/hqdefault.jpg",
-      "published_at": "2026-12-02T02:10:33+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "WsRv0NloG5Q",
-      "title": "반등에도 마냥 웃을 수 없는 시장…5500선이 중요한 이유 | 박병창 MP파트너스 대표 [마켓 인사이드]",
-      "source_url": "https://www.youtube.com/watch?v=WsRv0NloG5Q",
-      "thumbnail_url": "https://i4.ytimg.com/vi/WsRv0NloG5Q/hqdefault.jpg",
-      "published_at": "2026-12-02T00:19:08+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "DTmHtes3OyQ",
-      "title": "나흘만에 12%상승 이제 진짜 바닥인가? 아직 불안한 미국 앞으로 방향은?  [11/30 월요일 부티플 실시간 증시 라이브]",
-      "source_url": "https://www.youtube.com/watch?v=DTmHtes3OyQ",
-      "thumbnail_url": "https://i1.ytimg.com/vi/DTmHtes3OyQ/hqdefault.jpg",
-      "published_at": "2026-12-01T17:29:11+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "stocks",
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "zYZ8JkPaPZ4",
       "title": "\"반도체가 쉬어가는 사이 화장품·전력주가 움직였다\"… 오르다 밀린 오늘 증시에서 눈여겨볼 변화",
       "source_url": "https://www.youtube.com/watch?v=zYZ8JkPaPZ4",
@@ -415,44 +950,6 @@
       ],
       "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
       "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "iKnZGeC-Ew4",
-      "title": "12월 이 ETF 주목해라 미국지수 3종 다 챙긴다 #김수정본부장 #김경필 #돈쭐남",
-      "source_url": "https://www.youtube.com/shorts/iKnZGeC-Ew4",
-      "thumbnail_url": "https://i2.ytimg.com/vi/iKnZGeC-Ew4/hqdefault.jpg",
-      "published_at": "2026-12-01T11:30:26+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "etf"
-      ],
-      "topic_stances": [
-        {
-          "topic": "etf",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "iMWzoBQwhi4",
-      "title": "12월 이것 무조건 담아라 5060 노후준비 한방이다 #김수정본부장 #김경필 #돈쭐남",
-      "source_url": "https://www.youtube.com/shorts/iMWzoBQwhi4",
-      "thumbnail_url": "https://i2.ytimg.com/vi/iMWzoBQwhi4/hqdefault.jpg",
-      "published_at": "2026-12-01T11:00:28+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "t0VLmcKNlFs",
@@ -491,25 +988,6 @@
       ],
       "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
       "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "msRe1i9jMsk",
-      "title": "\"전국민 족쇄 채워졌다\" 못 벗어나요. 정부에서 진짜 머리썼어요. 국민연금 가입자만 호구됐습니다 | 김윤로 대표 풀버전 #김경필 #돈쭐남",
-      "source_url": "https://www.youtube.com/watch?v=msRe1i9jMsk",
-      "thumbnail_url": "https://i2.ytimg.com/vi/msRe1i9jMsk/hqdefault.jpg",
-      "published_at": "2026-12-01T10:30:04+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "RXFVFNxtngI",
@@ -555,44 +1033,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "vsc_74WF5Tc",
-      "title": "\"은퇴자 최적화 배당주\" 현존하는 가장 완벽한 ETF. 결국 SCHD만 모으는 진짜 이유 | 유동건 작가 2부 #schd",
-      "source_url": "https://www.youtube.com/watch?v=vsc_74WF5Tc",
-      "thumbnail_url": "https://i3.ytimg.com/vi/vsc_74WF5Tc/hqdefault.jpg",
-      "published_at": "2026-12-01T09:30:37+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "etf"
-      ],
-      "topic_stances": [
-        {
-          "topic": "etf",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "YsjDnIBSZVk",
-      "title": "“결국 한국이 해냈다” 고농축 우라늄 대체재 발견 한국 핵잠 진짜 무서워진다 | 김대영 군사평론가 3부",
-      "source_url": "https://www.youtube.com/watch?v=YsjDnIBSZVk",
-      "thumbnail_url": "https://i2.ytimg.com/vi/YsjDnIBSZVk/hqdefault.jpg",
-      "published_at": "2026-12-01T09:30:25+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "hd72SfCtwQg",
       "title": "올해만 63억원 벌었습니다, 오전 9시 50분을 노리세요 (대왕개미 홍인기)",
       "source_url": "https://www.youtube.com/watch?v=hd72SfCtwQg",
@@ -612,144 +1052,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "vKCgk3XuMi4",
-      "title": "삼전닉스 지금 안팔고 버티면 12월 말 '이렇게' 될 겁니다｜박진희 부장 1부",
-      "source_url": "https://www.youtube.com/watch?v=vKCgk3XuMi4",
-      "thumbnail_url": "https://i3.ytimg.com/vi/vKCgk3XuMi4/hqdefault.jpg",
-      "published_at": "2026-12-01T08:30:18+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "dve4tMLcKEE",
-      "title": "\"-80% 싹 다 잃고 깨달았습니다\" 폭락 오든말든 사모아라. 현존하는 ETF 중 가장 완벽합니다 | 윤기로운생활 1부",
-      "source_url": "https://www.youtube.com/watch?v=dve4tMLcKEE",
-      "thumbnail_url": "https://i1.ytimg.com/vi/dve4tMLcKEE/hqdefault.jpg",
-      "published_at": "2026-12-01T08:30:06+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "etf"
-      ],
-      "topic_stances": [
-        {
-          "topic": "etf",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "_kFf-wExQ6Q",
-      "title": "김정은 제거 시나리오 떴다. 초비상 걸린 평양 현재 상황 | 이춘근 박사 풀버전 2",
-      "source_url": "https://www.youtube.com/watch?v=_kFf-wExQ6Q",
-      "thumbnail_url": "https://i4.ytimg.com/vi/_kFf-wExQ6Q/hqdefault.jpg",
-      "published_at": "2026-12-01T07:30:26+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Ce-kQw7i00M",
-      "title": "\"11월부터 싹 바뀌었다\" 배당소득 2천 안 넘어도 건보료 폭탄맞는 이유 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=Ce-kQw7i00M",
-      "thumbnail_url": "https://i4.ytimg.com/vi/Ce-kQw7i00M/hqdefault.jpg",
-      "published_at": "2026-12-01T07:00:25+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Ux_xeUtH68U",
-      "title": "닷컴 버블과 완전히 다르다. AI 서사 붕괴의 진실 | 유신익 박사 2부",
-      "source_url": "https://www.youtube.com/watch?v=Ux_xeUtH68U",
-      "thumbnail_url": "https://i2.ytimg.com/vi/Ux_xeUtH68U/hqdefault.jpg",
-      "published_at": "2026-12-01T06:30:08+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "gyFK7xGkQuY",
-      "title": "미국 증시 흔들릴 때 주목해야 할 ‘이 ETF’ #민재기",
-      "source_url": "https://www.youtube.com/shorts/gyFK7xGkQuY",
-      "thumbnail_url": "https://i4.ytimg.com/vi/gyFK7xGkQuY/hqdefault.jpg",
-      "published_at": "2026-12-01T03:00:26+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "stocks",
-        "etf"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "etf",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "9UEfJ68VF6c",
-      "title": "삼성전자 하이닉스 이제 상승 전환? 증안펀드 효과인가? [11/30 월요일 부티플 실시간 증시 라이브]",
-      "source_url": "https://www.youtube.com/watch?v=9UEfJ68VF6c",
-      "thumbnail_url": "https://i2.ytimg.com/vi/9UEfJ68VF6c/hqdefault.jpg",
-      "published_at": "2026-11-30T16:53:04+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "9EyyqSumagE",
       "title": "집 산 사람 날벼락 맞았다, 12월부터 집값 확 뒤집힌다 (김인만 소장)",
       "source_url": "https://www.youtube.com/watch?v=9EyyqSumagE",
@@ -767,44 +1069,6 @@
       ],
       "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "aRso4neEwoc",
-      "title": "“한국 사람들 정말 똑똑해요” 카자흐스탄 전역에 싹다 퍼진 한국에 대한 놀라운 소문 | 오네게 풀버전",
-      "source_url": "https://www.youtube.com/watch?v=aRso4neEwoc",
-      "thumbnail_url": "https://i2.ytimg.com/vi/aRso4neEwoc/hqdefault.jpg",
-      "published_at": "2026-11-30T10:30:17+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "zk7VzvMQB4o",
-      "title": "\"고지서 받고 후회할래요?\" 2027년까지 싹 다 팔아라. 눈물의 급매 쏟아질 겁니다 | 제네시스박 풀버전 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=zk7VzvMQB4o",
-      "thumbnail_url": "https://i3.ytimg.com/vi/zk7VzvMQB4o/hqdefault.jpg",
-      "published_at": "2026-11-30T10:30:01+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "BFAUfslfo1I",
@@ -845,44 +1109,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "VBxfGKg7EpA",
-      "title": "\"빚투로 파산직전 수두룩\" 4050에 벌어지는 이상현상. 요즘 1억을 우습게 보는 이유 | 유동건 작가 1부 #경제위기",
-      "source_url": "https://www.youtube.com/watch?v=VBxfGKg7EpA",
-      "thumbnail_url": "https://i3.ytimg.com/vi/VBxfGKg7EpA/hqdefault.jpg",
-      "published_at": "2026-11-30T09:30:31+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "6gJC0pfd9MA",
-      "title": "\"한국 기술 없어 싹다 망했다\" 베트남 지금 초비상 걸린 이유 | 고영경 박사 풀버전",
-      "source_url": "https://www.youtube.com/watch?v=6gJC0pfd9MA",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6gJC0pfd9MA/hqdefault.jpg",
-      "published_at": "2026-11-30T09:30:13+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "JaFd9O5Iqkk",
       "title": "삼성전자 7만원, SK하이닉스 20만원 전망? 정말 말도 안 되는 소리입니다 (김장열 센터장)",
       "source_url": "https://www.youtube.com/watch?v=JaFd9O5Iqkk",
@@ -900,44 +1126,6 @@
       ],
       "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "r4w7lS_tJbQ",
-      "title": "전세계 초토화 시킨 몽골 고려만 정복 못한 진짜 이유 | 김장구 교수 1부",
-      "source_url": "https://www.youtube.com/watch?v=r4w7lS_tJbQ",
-      "thumbnail_url": "https://i3.ytimg.com/vi/r4w7lS_tJbQ/hqdefault.jpg",
-      "published_at": "2026-11-30T08:30:13+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "1quhOAQULwc",
-      "title": "삼성전자 폭등 예고? 한국만 아직 모르는 반도체 대형 호재 1가지 #이형수 #삼성전자",
-      "source_url": "https://www.youtube.com/shorts/1quhOAQULwc",
-      "thumbnail_url": "https://i2.ytimg.com/vi/1quhOAQULwc/hqdefault.jpg",
-      "published_at": "2026-11-30T07:42:29+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "VzKdzz9woqQ",
@@ -1016,44 +1204,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "Gj1TOKAvL4s",
-      "title": "삼성전자, SK하이닉스 정말 무서울 겁니다, 앞으로 급등할 때마다 파세요 (남석관 회장 풀버전)",
-      "source_url": "https://www.youtube.com/watch?v=Gj1TOKAvL4s",
-      "thumbnail_url": "https://i4.ytimg.com/vi/Gj1TOKAvL4s/hqdefault.jpg",
-      "published_at": "2026-11-29T08:45:32+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "RGLDwyL6gA8",
-      "title": "증시 한번 더 폭락할 겁니다, 반등 나올 때 '이 자산' 사세요 (이현훈 교수)",
-      "source_url": "https://www.youtube.com/watch?v=RGLDwyL6gA8",
-      "thumbnail_url": "https://i3.ytimg.com/vi/RGLDwyL6gA8/hqdefault.jpg",
-      "published_at": "2026-11-29T07:30:17+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "5zSm4qTA490",
       "title": "\"중국 막으려던 미국, GPU 사주던 고객까지 막았다\"…반도체 실적만 봐서는 몰랐던 하락의 이유",
       "source_url": "https://www.youtube.com/watch?v=5zSm4qTA490",
@@ -1071,25 +1221,6 @@
       ],
       "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
       "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "7_RtJh8NbNo",
-      "title": "다음주 코스피 심상치 않습니다, 삼성전자, SK하이닉스 싹다 '이렇게' 하세요 (김장열 센터장)",
-      "source_url": "https://www.youtube.com/watch?v=7_RtJh8NbNo",
-      "thumbnail_url": "https://i4.ytimg.com/vi/7_RtJh8NbNo/hqdefault.jpg",
-      "published_at": "2026-11-28T11:00:28+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "2oQ4qNnfng8",
@@ -1325,63 +1456,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "H4yL87Ujmyo",
-      "title": "ISA 만든 지 3년, 해지할까 더 굴릴까? 연금 이전과 과세이연",
-      "source_url": "https://www.youtube.com/shorts/H4yL87Ujmyo",
-      "thumbnail_url": "https://i1.ytimg.com/vi/H4yL87Ujmyo/hqdefault.jpg",
-      "published_at": "2026-11-23T13:30:04+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "fCeqOdDHupQ",
-      "title": "ISA에 뭘 담아야 할까? 스테이크 할인 쿠폰으로 풀어봤습니다",
-      "source_url": "https://www.youtube.com/shorts/fCeqOdDHupQ",
-      "thumbnail_url": "https://i3.ytimg.com/vi/fCeqOdDHupQ/hqdefault.jpg",
-      "published_at": "2026-11-23T12:30:29+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "CNtVIXZJlJc",
-      "title": "300만 원 벌고 300만 원 잃으면? ISA 손익통산으로 계산해 봤습니다",
-      "source_url": "https://www.youtube.com/shorts/CNtVIXZJlJc",
-      "thumbnail_url": "https://i4.ytimg.com/vi/CNtVIXZJlJc/hqdefault.jpg",
-      "published_at": "2026-11-23T11:30:30+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "TF1VKLJW1YQ",
       "title": "산(山)을 표현한 코스피, 그양반 갈 때도 예술로 가는구만",
       "source_url": "https://www.youtube.com/watch?v=TF1VKLJW1YQ",
@@ -1406,44 +1480,6 @@
       "source_url": "https://www.youtube.com/watch?v=PRNldZmsNHM",
       "thumbnail_url": "https://i1.ytimg.com/vi/PRNldZmsNHM/hqdefault.jpg",
       "published_at": "2026-11-21T11:47:06+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "PHU46Tg0Msw",
-      "title": "퇴직금을 주지 않고 버티는 기업들",
-      "source_url": "https://www.youtube.com/watch?v=PHU46Tg0Msw",
-      "thumbnail_url": "https://i1.ytimg.com/vi/PHU46Tg0Msw/hqdefault.jpg",
-      "published_at": "2026-11-20T09:45:13+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "KWIutLqKXfo",
-      "title": "공항 부자가 될 대한민국",
-      "source_url": "https://www.youtube.com/watch?v=KWIutLqKXfo",
-      "thumbnail_url": "https://i4.ytimg.com/vi/KWIutLqKXfo/hqdefault.jpg",
-      "published_at": "2026-11-19T10:05:39+00:00",
       "channel_name": "슈카월드",
       "topics": [
         "macro"

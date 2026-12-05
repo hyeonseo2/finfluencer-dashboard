@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:14:07.063179+00:00",
+  "generated_at": "2026-12-05T22:58:04.014172+00:00",
   "channels": [
     {
       "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
@@ -55,6 +55,25 @@
     "stocks"
   ],
   "videos": [
+    {
+      "video_id": "W5hWjH4yOCg",
+      "title": "비트코인 붕괴, 어떻게 해야 할까?",
+      "source_url": "https://www.youtube.com/watch?v=W5hWjH4yOCg",
+      "thumbnail_url": "https://i4.ytimg.com/vi/W5hWjH4yOCg/hqdefault.jpg",
+      "published_at": "2026-12-05T18:40:23+00:00",
+      "channel_name": "이효석아카데미",
+      "topics": [
+        "crypto"
+      ],
+      "topic_stances": [
+        {
+          "topic": "crypto",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
+    },
     {
       "video_id": "5Jpsg45Yquw",
       "title": "워렌 버핏 최고의 딜",
@@ -1453,25 +1472,6 @@
       ],
       "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
       "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "ao8sMC5Olh4",
-      "title": "\"완전히 놓쳤다\" 버핏도 못 산 바닥…폭락한 그날, 거장 10명은 실제로 뭘 했나",
-      "source_url": "https://www.youtube.com/watch?v=ao8sMC5Olh4",
-      "thumbnail_url": "https://i2.ytimg.com/vi/ao8sMC5Olh4/hqdefault.jpg",
-      "published_at": "2026-11-26T08:48:59+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
     }
   ]
 }

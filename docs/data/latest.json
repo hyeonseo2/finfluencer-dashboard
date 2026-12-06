@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:02:50.230489+00:00",
+  "generated_at": "2026-12-06T21:40:32.875858+00:00",
   "channels": [
     {
       "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
@@ -47,7 +47,6 @@
   "topics": [
     "commodities",
     "crypto",
-    "etf",
     "fx",
     "interest_rate",
     "macro",
@@ -56,12 +55,12 @@
   ],
   "videos": [
     {
-      "video_id": "VgDxNqSF9do",
-      "title": "[슈카월드] 급락하는 비트코인, 코인에 무슨 일이?/ 65세 정년 연장안 발의, 청년 고용은? / 나스닥 23시간 거래 시작/ 위대한 투자자 워런 버핏 별세 / 12월인데 반팔?",
-      "source_url": "https://www.youtube.com/watch?v=VgDxNqSF9do",
-      "thumbnail_url": "https://i3.ytimg.com/vi/VgDxNqSF9do/hqdefault.jpg",
-      "published_at": "2026-12-06T11:22:41+00:00",
-      "channel_name": "슈카월드",
+      "video_id": "UMAonWj9kR8",
+      "title": "엔비디아·오픈AI 악재 속 뉴욕증시 하락 마감...반도체·코인 줄줄이 '급락'_26.12.07 | 여도은, 박명석, 성상현 [월스트리트 모닝브리핑]",
+      "source_url": "https://www.youtube.com/watch?v=UMAonWj9kR8",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UMAonWj9kR8/hqdefault.jpg",
+      "published_at": "2026-12-06T20:23:57+00:00",
+      "channel_name": "삼프로TV 3PROTV",
       "topics": [
         "stocks",
         "commodities",
@@ -81,8 +80,56 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "3hHBVhvSrHs",
+      "title": "어디까지 내려가나? 코스피 삼성전자 하이닉스 비트코인 모두 폭락 [12/6 일요일 부티플 실시간 증시 라이브]",
+      "source_url": "https://www.youtube.com/watch?v=3hHBVhvSrHs",
+      "thumbnail_url": "https://i4.ytimg.com/vi/3hHBVhvSrHs/hqdefault.jpg",
+      "published_at": "2026-12-06T16:40:29+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "stocks",
+        "crypto"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "crypto",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "wNqDN-ZbZq8",
+      "title": "어디까지 내려가나? 코스피 삼성전자 하이닉스 비트코인 모두 폭락 [12/6 일요일 부티플 실시간 증시 라이브]",
+      "source_url": "https://www.youtube.com/watch?v=wNqDN-ZbZq8",
+      "thumbnail_url": "https://i4.ytimg.com/vi/wNqDN-ZbZq8/hqdefault.jpg",
+      "published_at": "2026-12-06T14:35:15+00:00",
+      "channel_name": "부티플 - 부의 배수를 높여라",
+      "topics": [
+        "stocks",
+        "crypto"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "crypto",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "uY_B11eyxDA",
@@ -979,30 +1026,6 @@
       "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
     },
     {
-      "video_id": "sd-FzFVG29A",
-      "title": "\"지금 여기에 몰리고 있어요\" 2027년 이 ETF 무섭게 오릅니다. 12월부터 미리 쓸어 담으세요 | 투자대디 30분 요약 #김경필 #돈쭐남",
-      "source_url": "https://www.youtube.com/watch?v=sd-FzFVG29A",
-      "thumbnail_url": "https://i4.ytimg.com/vi/sd-FzFVG29A/hqdefault.jpg",
-      "published_at": "2026-12-04T11:30:32+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "commodities",
-        "etf"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        },
-        {
-          "topic": "etf",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
       "video_id": "AHBvh11v4-o",
       "title": "기업이 돈을 번다고 내 주식이 오를 것이라는 순진한 생각",
       "source_url": "https://www.youtube.com/watch?v=AHBvh11v4-o",
@@ -1163,54 +1186,6 @@
       ],
       "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
       "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Dj-WKUtI7zM",
-      "title": "[12월 4일 마감시황] 코스피 5% 급락, 다음 주 반등 가능할까? 외국인 수급과 FOMC·브로드컴 실적이 관건ㅣ홍선애, 이권희, 김장열 [클로징벨 라이브]",
-      "source_url": "https://www.youtube.com/watch?v=Dj-WKUtI7zM",
-      "thumbnail_url": "https://i1.ytimg.com/vi/Dj-WKUtI7zM/hqdefault.jpg",
-      "published_at": "2026-12-04T08:23:21+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "stocks",
-        "interest_rate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "interest_rate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "3hHBVhvSrHs",
-      "title": "어디까지 내려가나? 코스피 삼성전자 하이닉스 비트코인 모두 폭락 [12/6 일요일 부티플 실시간 증시 라이브]",
-      "source_url": "https://www.youtube.com/watch?v=3hHBVhvSrHs",
-      "thumbnail_url": "https://i4.ytimg.com/vi/3hHBVhvSrHs/hqdefault.jpg",
-      "published_at": "2026-12-03T14:29:56+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "stocks",
-        "crypto"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
     },
     {
       "video_id": "Atr8eIvaKiM",
@@ -1475,6 +1450,25 @@
       "source_url": "https://www.youtube.com/watch?v=2oQ4qNnfng8",
       "thumbnail_url": "https://i3.ytimg.com/vi/2oQ4qNnfng8/hqdefault.jpg",
       "published_at": "2026-11-27T10:55:42+00:00",
+      "channel_name": "슈카월드",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
+      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+    },
+    {
+      "video_id": "glG__Zh1woE",
+      "title": "AI 데이터센터는 버블인가",
+      "source_url": "https://www.youtube.com/watch?v=glG__Zh1woE",
+      "thumbnail_url": "https://i4.ytimg.com/vi/glG__Zh1woE/hqdefault.jpg",
+      "published_at": "2026-11-26T10:06:54+00:00",
       "channel_name": "슈카월드",
       "topics": [
         "macro"

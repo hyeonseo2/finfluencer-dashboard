@@ -7,6 +7,10 @@ on:
       - "docs/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Pages Data Build"]
+    branches: [main]
+    types: [completed]
 
 permissions:
   contents: read
@@ -15,10 +19,11 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository)
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -26,6 +31,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # The collector's data commit is newer than its triggering commit.
+          ref: main
+          persist-credentials: false
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

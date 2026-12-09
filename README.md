@@ -28,7 +28,8 @@ YouTube 금융 및 거시경제 채널의 최신 영상을 수집하고, 이를 
   * 외환(FX)
   * 거시경제
 * 영상 리스트 탐색 및 검색 기능
-* 토픽별 의견(관점) 라벨 제공
+* 동일 이슈나 토픽을 다룬 서로 다른 채널의 최근 7일 영상 비교
+* 한국 시간 기준 수집 시각과 주제별 영상 수 표시
 
 
 ---
@@ -73,12 +74,14 @@ docs/
 * 파일: `.github/workflows/data-collection.yml`
 * 주기적으로 실행 (매시간)
 * `scripts/build_pages_data.py` 실행
-* 결과(`latest.json`) 자동 커밋
+* 채널 목록 또는 수집 코드가 바뀌면 즉시 수집
+* 결과(`latest.json`) 자동 커밋. 개별 RSS 요청이 실패하면 그 채널의 직전 수집 영상을 재사용
 
 ### Pages Deployment
 
 * 파일: `.github/workflows/pages.yml`
-* `docs/` 변경 시 자동 배포
+* 수집 성공 후 최신 `main`의 `docs/`를 자동 배포
+* 화면 파일 직접 변경 및 수동 배포도 지원
 
 ---
 
@@ -104,7 +107,7 @@ docs/data/latest.json
 
 1. `sample_seed_channels.json`에서 채널 추가 / 삭제 / 수정
 2. GitHub에 push
-3. GitHub Actions (`data-collection.yml`) 실행
+3. GitHub Actions (`data-collection.yml`) 자동 실행
 4. `docs/data/latest.json` 자동 재생성
 5. GitHub Pages에 자동 반영
 

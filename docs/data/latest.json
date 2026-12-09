@@ -1,74 +1,95 @@
 {
-  "generated_at": "2026-12-09T02:22:08.213172+00:00",
+  "generated_at": "2026-12-09T14:37:26.914202+00:00",
   "channels": [
     {
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "display_name": "슈카월드",
-      "handle": "@syukaworld",
-      "category_primary": "macro",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "display_name": "삼프로TV 3PROTV",
-      "handle": "@3protv",
-      "category_primary": "macro",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "display_name": "김작가 TV",
-      "handle": "@lucky_tv",
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "display_name": "오선의 미국 증시 라이브",
+      "handle": null,
+      "description": "미국 증시 · 장 마감 브리핑",
+      "short_name": "오선",
       "category_primary": "stocks",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
+      "channel_avatar_url": null
     },
     {
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "display_name": "달란트투자",
-      "handle": "@talentinvestment",
-      "category_primary": "stocks",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "display_name": "이효석아카데미",
-      "handle": "@hs_academy",
-      "category_primary": "stocks",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "display_name": "부티플 - 부의 배수를 높여라",
-      "handle": "@money-multiple",
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "display_name": "월가아재의 과학적 투자",
+      "handle": null,
+      "description": "통화정책 · 거시경제",
+      "short_name": "월가",
       "category_primary": "macro",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+      "channel_avatar_url": null
+    },
+    {
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "display_name": "소수몽키",
+      "handle": null,
+      "description": "미국 주식 · 산업 테마",
+      "short_name": "소몽",
+      "category_primary": "stocks",
+      "channel_avatar_url": null
+    },
+    {
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "display_name": "전인구경제연구소",
+      "handle": null,
+      "description": "금융시장 · 자산별 이슈",
+      "short_name": "전",
+      "category_primary": "macro",
+      "channel_avatar_url": null
+    },
+    {
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "display_name": "박종훈의 지식한방",
+      "handle": null,
+      "description": "거시경제 · 증시 해설",
+      "short_name": "한방",
+      "category_primary": "macro",
+      "channel_avatar_url": null
+    },
+    {
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "display_name": "나숲의 국내주식",
+      "handle": null,
+      "description": "국내 주식 · 배당 ETF",
+      "short_name": "나숲",
+      "category_primary": "etf",
+      "channel_avatar_url": null
     }
   ],
   "topics": [
+    "bonds",
     "commodities",
     "crypto",
+    "dividends",
     "etf",
     "fx",
     "interest_rate",
     "macro",
     "real_estate",
-    "stocks"
+    "stocks",
+    "technology"
   ],
   "videos": [
     {
-      "video_id": "Sq6CAYs4rnw",
-      "title": "FOMC 이후 시장 방향은 어디로 갈까? 지금 섣불리 움직이면 안 되는 이유  | 김태균 하나증권 광주금융센터 PB [더블 크루]",
-      "source_url": "https://www.youtube.com/watch?v=Sq6CAYs4rnw",
-      "thumbnail_url": "https://i4.ytimg.com/vi/Sq6CAYs4rnw/hqdefault.jpg",
-      "published_at": "2026-12-09T01:51:24+00:00",
-      "channel_name": "삼프로TV 3PROTV",
+      "video_id": "QUmDOpFjW5g",
+      "title": "[생방송]  기준금리 결정, FOMC 기자회견｜ 엔비디아, 분기보고서 제출 마감일 ｜실적발표: 브로드컴, 어도비｜  -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=QUmDOpFjW5g",
+      "thumbnail_url": "https://i2.ytimg.com/vi/QUmDOpFjW5g/hqdefault.jpg",
+      "published_at": "2026-12-09T11:57:49+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
       "topics": [
-        "commodities",
+        "stocks",
+        "technology",
         "interest_rate"
       ],
       "topic_stances": [
         {
-          "topic": "commodities",
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
           "stance": "neutral"
         },
         {
@@ -76,16 +97,17 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "rRBMmkmXm1I",
-      "title": "결국 실적에 수렴한다…힘 못쓰던 화장품, 이제 달릴 차례? | 박종대 하나증권 ﻿리서치센터 수석연구위원  [더블 업]",
-      "source_url": "https://www.youtube.com/watch?v=rRBMmkmXm1I",
-      "thumbnail_url": "https://i3.ytimg.com/vi/rRBMmkmXm1I/hqdefault.jpg",
-      "published_at": "2026-12-09T01:30:07+00:00",
-      "channel_name": "삼프로TV 3PROTV",
+      "video_id": "Mtat9e1k4Qo",
+      "title": "치솟는 전월세 시장 앞으로 이렇게 됩니다(ft.한문도 교수 2부)",
+      "description": "#부동산 #전월세 #폭등 #집값 \n\n촬영날짜 : 2026년  12월 3일\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=Mtat9e1k4Qo",
+      "thumbnail_url": "https://i2.ytimg.com/vi/Mtat9e1k4Qo/hqdefault.jpg",
+      "published_at": "2026-12-09T07:22:06+00:00",
+      "channel_name": "전인구경제연구소",
       "topics": [
         "macro"
       ],
@@ -95,35 +117,17 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "cD92hPQJ4s8",
-      "title": "모두가 우려하는 메모리 가격 하락...오히려 기회? 내년 하반기 반도체 수요가 바뀌나 | 문서진 시너지인사이트랩 대표 [더블 체크]",
-      "source_url": "https://www.youtube.com/watch?v=cD92hPQJ4s8",
-      "thumbnail_url": "https://i4.ytimg.com/vi/cD92hPQJ4s8/hqdefault.jpg",
-      "published_at": "2026-12-09T01:04:52+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "59lXmqbopQ4",
-      "title": "코스피 반등 아직 믿기 어려운 이유...시장의 진짜 변수는 따로 있다? | 박병창 MP파트너스 대표 [마켓 인사이드]",
-      "source_url": "https://www.youtube.com/watch?v=59lXmqbopQ4",
-      "thumbnail_url": "https://i2.ytimg.com/vi/59lXmqbopQ4/hqdefault.jpg",
-      "published_at": "2026-12-09T00:20:32+00:00",
-      "channel_name": "삼프로TV 3PROTV",
+      "video_id": "gzDbEetO-DM",
+      "title": "지금 주식 사도 될까?(ft.성승현 작가 2부)",
+      "description": "#삼성전자 #sk하이닉스 #주식 #주식투자 #엔비디아 #주식차트 #주식차트보는법 #주식분석\n\n🚩 《성승현의 캔들차트 5대 분석기법》신간 도서 바로가기\nhttps://vo.la/cpe3osA\n\n성승현 저자 특별 강연 (서울)\nhttps://vo.la/koUijRD\n\n성승현 저자 특별 강연 (부산)\nhttps://vo.la/fWY1Gvf\n\n성승현 저자 첫 번째 저서\nhttps://vo.la/OSsg15i\n\n촬영날짜 : 2026년 12월 01일\n\n00:00 인트로\n00:25 캔들에서 알 수 있는 것들\n03:11 네이버 차트 분석\n05:59 월봉 240이평 확인 방법\n07:54 기업별로 차트 투자 확인 방법\n09:16 엔비디아 차트 분석\n10:34 레버리지 차트는 분석이 되는가?\n11:05 투자하는 사람들에게 한 마디\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=gzDbEetO-DM",
+      "thumbnail_url": "https://i4.ytimg.com/vi/gzDbEetO-DM/hqdefault.jpg",
+      "published_at": "2026-12-09T01:25:16+00:00",
+      "channel_name": "전인구경제연구소",
       "topics": [
         "stocks"
       ],
@@ -133,167 +137,20 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "hmzjJ7a8T3s",
-      "title": "삼전닉스 목표가 반토막…메모리 정점론 vs HBM 가격 2배 뛴다 | 내년 글로벌 선박 발주 감소 전망…중국은 2배 증설? | 권순우 삼프로TV 취재팀장 [뉴스3]",
-      "source_url": "https://www.youtube.com/watch?v=hmzjJ7a8T3s",
-      "thumbnail_url": "https://i1.ytimg.com/vi/hmzjJ7a8T3s/hqdefault.jpg",
-      "published_at": "2026-12-08T23:45:06+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "z4lnJhQsKXQ",
-      "title": "FOMC보다 중요한 변수 따로 있다? AI 시장을 위협하는 진짜 리스크 | 여도은, 김열매 더큐리어스 대표 [글로벌 인터뷰]",
-      "source_url": "https://www.youtube.com/watch?v=z4lnJhQsKXQ",
-      "thumbnail_url": "https://i3.ytimg.com/vi/z4lnJhQsKXQ/hqdefault.jpg",
-      "published_at": "2026-12-08T23:05:22+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "commodities",
-        "interest_rate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        },
-        {
-          "topic": "interest_rate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "pBrkGPFAqdo",
-      "title": "엔비디아, 10-Q 제출 기한 D-1…마이크로소프트, AI 속도 조절 5개항 제안 | 여도은, 박명석 큐레이터 [월가 뉴스레터]",
-      "source_url": "https://www.youtube.com/watch?v=pBrkGPFAqdo",
-      "thumbnail_url": "https://i1.ytimg.com/vi/pBrkGPFAqdo/hqdefault.jpg",
-      "published_at": "2026-12-08T22:17:30+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "p2Q1IvYy8JQ",
-      "title": "여러분의 계좌를 PLUS 해드립니다 | 김동환, 서동주, 박상혁, 최윤영 [크립토 PLUS]",
-      "source_url": "https://www.youtube.com/watch?v=p2Q1IvYy8JQ",
-      "thumbnail_url": "https://i1.ytimg.com/vi/p2Q1IvYy8JQ/hqdefault.jpg",
-      "published_at": "2026-12-08T20:29:45+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "wNqDN-ZbZq8",
-      "title": "어디까지 내려가나? 코스피 삼성전자 하이닉스 비트코인 모두 폭락 [12/8 화요일 부티플 실시간 증시 라이브]",
-      "source_url": "https://www.youtube.com/watch?v=wNqDN-ZbZq8",
-      "thumbnail_url": "https://i4.ytimg.com/vi/wNqDN-ZbZq8/hqdefault.jpg",
-      "published_at": "2026-12-08T15:12:41+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
+      "video_id": "RJg4U-MbwBM",
+      "title": "【미국 증시 오늘의 요약】 FOMC 금리 결정 앞두고 숨 고른 미 증시…반도체 주춤·소프트웨어 강세  -  2026/12/08",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 08일 (화) 증시 요약\n02:45 26년 12월 09일 (수) 주요 일정",
+      "source_url": "https://www.youtube.com/watch?v=RJg4U-MbwBM",
+      "thumbnail_url": "https://i3.ytimg.com/vi/RJg4U-MbwBM/hqdefault.jpg",
+      "published_at": "2026-12-08T23:02:10+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
       "topics": [
         "stocks",
-        "crypto"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "uc7S39__91s",
-      "title": "어디까지 내려가나? 코스피 삼성전자 하이닉스 비트코인 모두 폭락 [12/8 화요일 부티플 실시간 증시 라이브]",
-      "source_url": "https://www.youtube.com/watch?v=uc7S39__91s",
-      "thumbnail_url": "https://i2.ytimg.com/vi/uc7S39__91s/hqdefault.jpg",
-      "published_at": "2026-12-08T14:52:14+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "stocks",
-        "crypto"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "3bq2MlrBKCM",
-      "title": "금이라면 사족을 못쓰는 럼프형",
-      "source_url": "https://www.youtube.com/shorts/3bq2MlrBKCM",
-      "thumbnail_url": "https://i4.ytimg.com/vi/3bq2MlrBKCM/hqdefault.jpg",
-      "published_at": "2026-12-08T13:37:42+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "y6fby8zk-CI",
-      "title": "코스피 대차잔고 수직 낙하! FOMC 앞두고 포착된 수급 변화, 현금 투입은 딱 '이때'ㅣ명민준, 서수진, 이지환 [주린이 구조대]",
-      "source_url": "https://www.youtube.com/watch?v=y6fby8zk-CI",
-      "thumbnail_url": "https://i2.ytimg.com/vi/y6fby8zk-CI/hqdefault.jpg",
-      "published_at": "2026-12-08T12:00:37+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "stocks",
-        "commodities",
+        "technology",
         "interest_rate"
       ],
       "topic_stances": [
@@ -302,7 +159,7 @@
           "stance": "neutral"
         },
         {
-          "topic": "commodities",
+          "topic": "technology",
           "stance": "neutral"
         },
         {
@@ -310,16 +167,47 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "rl2oPuno1BQ",
-      "title": "“역대급 기회 터진다” 지금부터 무조건 모아라 결국 압도적 황제주 된다 l 김지훈 대표 3부",
-      "source_url": "https://www.youtube.com/watch?v=rl2oPuno1BQ",
-      "thumbnail_url": "https://i3.ytimg.com/vi/rl2oPuno1BQ/hqdefault.jpg",
-      "published_at": "2026-12-08T11:30:04+00:00",
-      "channel_name": "달란트투자",
+      "video_id": "6RmM6uy-9VM",
+      "title": "[26년 12월 08일 화]  엔비디아 법무책임자, 청문회 증언 공개｜ 뉴욕시, 고소득층 대상 증세 추진 ｜10년물 국채 경매 ｜  -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=6RmM6uy-9VM",
+      "thumbnail_url": "https://i3.ytimg.com/vi/6RmM6uy-9VM/hqdefault.jpg",
+      "published_at": "2026-12-08T22:40:03+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology",
+        "bonds"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        },
+        {
+          "topic": "bonds",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "P_W08C0kiOc",
+      "title": "빌게이츠가 쇼크 시점까지 찍었다? 섬뜩한 경고의 숨은 수혜주들",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)https://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=P_W08C0kiOc",
+      "thumbnail_url": "https://i1.ytimg.com/vi/P_W08C0kiOc/hqdefault.jpg",
+      "published_at": "2026-12-08T11:31:12+00:00",
+      "channel_name": "소수몽키",
       "topics": [
         "macro"
       ],
@@ -329,23 +217,64 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "lU_cXkAvm9A",
-      "title": "\"SCHD 이거 왜 해요?\" 가진 돈 전부 이 ETF 사 모으세요. 필요할 때 현금 따박따박 꽂힙니다 | 배당머니 2부",
-      "source_url": "https://www.youtube.com/watch?v=lU_cXkAvm9A",
-      "thumbnail_url": "https://i1.ytimg.com/vi/lU_cXkAvm9A/hqdefault.jpg",
-      "published_at": "2026-12-08T11:30:04+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
+      "video_id": "ecz4mMsHx04",
+      "title": "[월가아재] 정부는 왜 일찍 움직였나? 달라진 코스피 시간표",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기:  https://valleyai.link/3as\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/3as\n\n00:00 정부가 꺼낸 두 카드\n01:30 정부가 일찍 움직인 이유\n02:38 증안펀드의 크기와 성격\n04:41 과거 세 번의 매입\n05:55 주가를 돌린 변수\n08:10 자본시장 대전환위원회\n10:36 국민연금과 금융사의 돈\n15:01 정치 사이클과 강세 시기\n20:23 남은 카드는 재정\n22:38 AI 투자와 연준 금리\n25:37 정책에 민감한 코스닥\n29:46 앞으로 확인할 신호",
+      "source_url": "https://www.youtube.com/watch?v=ecz4mMsHx04",
+      "thumbnail_url": "https://i2.ytimg.com/vi/ecz4mMsHx04/hqdefault.jpg",
+      "published_at": "2026-12-08T11:00:33+00:00",
+      "channel_name": "월가아재의 과학적 투자",
       "topics": [
-        "commodities",
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "1TgVkM_Ch54",
+      "title": "7월 삼전, 닉스 하락을 미리 예상했던 이유(ft.성승현 작가 1부)",
+      "description": "#삼성전자 #sk하이닉스 #주식 #주식투자 #주식전망 #폭락장 #하락장 #주식차트 #주식차트보는법 #주식분석 \n\n🚩 《성승현의 캔들차트 5대 분석기법》신간 도서 바로가기\nhttps://vo.la/cpe3osA\n\n성승현 저자 특별 강연 (서울)\nhttps://vo.la/koUijRD\n\n성승현 저자 특별 강연 (부산)\nhttps://vo.la/fWY1Gvf\n\n성승현 저자 첫 번째 저서\nhttps://vo.la/OSsg15i\n\n촬영날짜 : 2026년 12월 01일\n\n00:00 인트로\n00:52 7월에 삼전과 하이닉스를 폭락하는 주장을 하게 된 근거\n02:56 폭락 차트를 만났을 때 매도하는 방법\n05:45 상승추세로 전환 될때 나오는 시그널\n08:09 차트에서 보는 것\n09:52 보조지표를 안 보는 이유\n11:19 하방추세지만 괜찮은 차트를 가진 기업들\n12:45 증권사들 마다의 캔들 차이\n14:56 나스닥 차트 분석\n17:17 가짜 뉴스로 인한 차트 혼동\n18:54 제일 중요한 건 매도인 이유\n19:56 상승 추세를 타는 방법\n22:18 데일리하게 투자할 때 쓰는 방법\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=1TgVkM_Ch54",
+      "thumbnail_url": "https://i2.ytimg.com/vi/1TgVkM_Ch54/hqdefault.jpg",
+      "published_at": "2026-12-08T10:42:37+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "yPEidNz9F2Y",
+      "title": "배당만 보던 시대는 끝났습니다! 자사주 매입까지 챙기는 국내 ETF 7종 총정리",
+      "description": "배당과 자사주 매입을 함께 반영하는 국내 주주환원 고배당·액티브 ETF 7종의 운용 전략과 구성종목, 실부담비율, 수익률을 한눈에 비교해 드립니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=yPEidNz9F2Y",
+      "thumbnail_url": "https://i2.ytimg.com/vi/yPEidNz9F2Y/hqdefault.jpg",
+      "published_at": "2026-12-08T05:53:52+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "dividends",
         "etf"
       ],
       "topic_stances": [
         {
-          "topic": "commodities",
+          "topic": "dividends",
           "stance": "neutral"
         },
         {
@@ -353,138 +282,45 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "btD_JtRY2Bw",
-      "title": "삼성전자 지금 안 팔고 버티면, 결국 장기적으로 ‘이렇게’ 됩니다 (이창훈 단장)",
-      "source_url": "https://www.youtube.com/watch?v=btD_JtRY2Bw",
-      "thumbnail_url": "https://i3.ytimg.com/vi/btD_JtRY2Bw/hqdefault.jpg",
-      "published_at": "2026-12-08T11:15:40+00:00",
-      "channel_name": "김작가 TV",
+      "video_id": "tgu1rfKxE5c",
+      "title": "비트코인 AI 해킹 공포 진짜 현실이 될까? (ft.이지민 대표 1부)",
+      "description": "#이지민 #비트코인 #비트코인폭락 #AI해킹 #양자컴퓨터 #스테이블코인 #가상자산 #암호화폐 #코인시장\n\n촬영날짜: 2026년 12월 07일\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=tgu1rfKxE5c",
+      "thumbnail_url": "https://i1.ytimg.com/vi/tgu1rfKxE5c/hqdefault.jpg",
+      "published_at": "2026-12-08T00:50:20+00:00",
+      "channel_name": "전인구경제연구소",
       "topics": [
-        "stocks",
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "gu9ISODbmKc",
-      "title": "반토막난 비트코인, 시장이 무서워하는 시나리오는 무엇인가",
-      "source_url": "https://www.youtube.com/watch?v=gu9ISODbmKc",
-      "thumbnail_url": "https://i4.ytimg.com/vi/gu9ISODbmKc/hqdefault.jpg",
-      "published_at": "2026-12-08T11:13:54+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
+        "technology",
         "crypto"
       ],
       "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        },
         {
           "topic": "crypto",
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "s8Loj2nWyQA",
-      "title": "\"잔인하지만 결국 옮겨갑니다\"...삼전닉스 버티는 개미들이 꼭 봐야 할 차기 주도주ㅣ명민준, 서수진, 황유현 [주린이 구조대]",
-      "source_url": "https://www.youtube.com/watch?v=s8Loj2nWyQA",
-      "thumbnail_url": "https://i4.ytimg.com/vi/s8Loj2nWyQA/hqdefault.jpg",
-      "published_at": "2026-12-08T11:00:39+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "ZvfoLDiNLWc",
-      "title": "\"연 17%씩 나옵니다\" 60대는 그냥 이 ETF 사세요. 안전한데 배당도 퍼줍니다 | 김수한 연금컨설턴트 2부 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=ZvfoLDiNLWc",
-      "thumbnail_url": "https://i3.ytimg.com/vi/ZvfoLDiNLWc/hqdefault.jpg",
-      "published_at": "2026-12-08T10:45:54+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "etf"
-      ],
-      "topic_stances": [
-        {
-          "topic": "etf",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "lZiLxRhbXsc",
-      "title": "이 주식' 왜 안 사는지 모르겠다, 결국 압도적인 황제주가 된다 (이창훈 단장)",
-      "source_url": "https://www.youtube.com/watch?v=lZiLxRhbXsc",
-      "thumbnail_url": "https://i1.ytimg.com/vi/lZiLxRhbXsc/hqdefault.jpg",
-      "published_at": "2026-12-08T10:30:21+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "e4IMXl8SauU",
-      "title": "극비리에 한국 찾은 러시아 한국에 태도 급변한 진짜 이유 | 김민석 특파원 3부",
-      "source_url": "https://www.youtube.com/watch?v=e4IMXl8SauU",
-      "thumbnail_url": "https://i2.ytimg.com/vi/e4IMXl8SauU/hqdefault.jpg",
-      "published_at": "2026-12-08T10:30:18+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "_FLzqhRJBhU",
-      "title": "[26.12.08 오후 방송 전체보기] 미국 반도체 흔들림에도 되살아난 반도체 투톱...FOMC 앞두고 점검할 국내증시 투자 전략은",
-      "source_url": "https://www.youtube.com/watch?v=_FLzqhRJBhU",
-      "thumbnail_url": "https://i4.ytimg.com/vi/_FLzqhRJBhU/hqdefault.jpg",
-      "published_at": "2026-12-08T10:13:36+00:00",
-      "channel_name": "삼프로TV 3PROTV",
+      "video_id": "-8eiQuy0t_c",
+      "title": "【미국 증시 오늘의 요약】 엔비디아 혼란·테슬라 합병 무산에 기술주 급락…시선은 12월 FOMC로  -  2026/12/07",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 07일 (월) 증시 요약\n02:35 26년 12월 08일 (화) 주요 일정",
+      "source_url": "https://www.youtube.com/watch?v=-8eiQuy0t_c",
+      "thumbnail_url": "https://i2.ytimg.com/vi/-8eiQuy0t_c/hqdefault.jpg",
+      "published_at": "2026-12-07T23:03:23+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
       "topics": [
         "stocks",
-        "commodities",
+        "technology",
         "interest_rate"
       ],
       "topic_stances": [
@@ -493,7 +329,7 @@
           "stance": "neutral"
         },
         {
-          "topic": "commodities",
+          "topic": "technology",
           "stance": "neutral"
         },
         {
@@ -501,178 +337,127 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "5QbwQ17g0lw",
-      "title": "“미국이 전재산 걸었습니다” 비트코인 폭락에 대한 충격 소문 | 김창익 대표, 신동준 작가 특집",
-      "source_url": "https://www.youtube.com/watch?v=5QbwQ17g0lw",
-      "thumbnail_url": "https://i2.ytimg.com/vi/5QbwQ17g0lw/hqdefault.jpg",
-      "published_at": "2026-12-08T09:30:22+00:00",
-      "channel_name": "달란트투자",
+      "video_id": "Ajhva8O2qG0",
+      "title": "[26년 12월 07일 월]  테슬라, 스페이스X와의 합병 논의 종료 ｜엔비디아, 분기보고서 제출 연기 ｜미 증시, 23시간 거래 시대 개막 ｜  -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=Ajhva8O2qG0",
+      "thumbnail_url": "https://i2.ytimg.com/vi/Ajhva8O2qG0/hqdefault.jpg",
+      "published_at": "2026-12-07T22:36:55+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
       "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "OqzMGNsu65s",
+      "title": "[월가아재] 삼전닉스 손실, 무력감의 실체를 들여다봅니다 (대처법 2편)",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기:  https://valleyai.link/3as\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/3as\n\n00:00 손실이 괴로운 이유\n00:36 Dukkha의 본래 뜻\n01:57 컨트롤할 수 없는 시장\n02:43 바꿀 수 있는 것과 없는 것\n03:24 노력에 비례하지 않는 영역\n04:21 무작위성과 운칠기삼\n05:59 버핏과 미스터 마켓\n06:29 고집멸도로 읽는 손실\n08:22 몸에 좋은 건 밋밋하다",
+      "source_url": "https://www.youtube.com/watch?v=OqzMGNsu65s",
+      "thumbnail_url": "https://i4.ytimg.com/vi/OqzMGNsu65s/hqdefault.jpg",
+      "published_at": "2026-12-07T11:42:33+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "DiU9UPPbcgE",
+      "title": "AI 때문에 기존 보안 다 무용지물? AI발 보안 대교체 사이클의 수혜주들",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)https://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=DiU9UPPbcgE",
+      "thumbnail_url": "https://i1.ytimg.com/vi/DiU9UPPbcgE/hqdefault.jpg",
+      "published_at": "2026-12-07T10:55:08+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "kAoE8d4KzFM",
+      "title": "무조건 원자력에 투자하는 이유(ft.정범진 교수 1부)",
+      "description": "#원자력 #원전 #원전산업 #원전주 #전력 #태양광 #LNG #원전테마\n\n촬영날짜 : 2026년 11월 30일\n\n00:00 인트로\n02:00 대한민국이 원자력 강국이 된 이유\n08:36 한국의 원자력 순위\n11:04 전기 부족으로 인한 원전 수 증설\n15:14 호르무즈 해협 사태 이후로 에너지 안보성\n18:07 한국에서 태양열과 풍력에너지를 못하는 이유\n19:36 한국의 원자력 대량 생산 판매\n22:42 원전 건설에 대한 부지 선정\n26:28 AI데이터센터로 인한 원전 건설\n29:00 원전이 설치 후 공급되는 시기\n32:27 LNG의 장점\n35:23 향후 전기료 인상\n36:46 원자력 안정성에 대한 진실\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=kAoE8d4KzFM",
+      "thumbnail_url": "https://i4.ytimg.com/vi/kAoE8d4KzFM/hqdefault.jpg",
+      "published_at": "2026-12-06T23:30:03+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "sC9a-4EVxVU",
+      "title": "비트코인, 젠슨황, 메모리까지 이젠 코스피가 감당하기 어렵습니다.",
+      "description": "💡 1월 (서울, 부산) 오프라인 특강 듣고 월 멤버십 가입하기\n      12월 멤버십에 가입하면 오프라인 특강에 초대받을 수 있습니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 4회 멤버십 강의 & 월별 포트폴리오\n◾️ 서울 특강 1/16(토), 부산 특강 1/17(일)\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=sC9a-4EVxVU",
+      "thumbnail_url": "https://i4.ytimg.com/vi/sC9a-4EVxVU/hqdefault.jpg",
+      "published_at": "2026-12-06T08:45:27+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "stocks",
         "crypto"
       ],
       "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
         {
           "topic": "crypto",
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "sW3gMojKuL4",
-      "title": "극단적인 비관론까지 반영한 삼전닉스…반도체 2차 랠리를 가로막는 마지막 변수 | 홍선애, 장우진 금시공 대표 [여의도 인사이트]",
-      "source_url": "https://www.youtube.com/watch?v=sW3gMojKuL4",
-      "thumbnail_url": "https://i4.ytimg.com/vi/sW3gMojKuL4/hqdefault.jpg",
-      "published_at": "2026-12-08T09:30:13+00:00",
-      "channel_name": "삼프로TV 3PROTV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UChlv4GSd7OQl3js-jkLOnFA",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/--qajlNgqpwDCjcupwfYwXsgXS3szfhMEEFGI1ouLTj4CKOtwGOyXGR7xl8-tzOGCDFt9umfqQ=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "1drnK0qnp3c",
-      "title": "\"현금 들고 이 때 집 사세요\" 버티다가 평생 빚더미 앉는다. 곧 다가올 최악의 경기침체. 주식시장도 폭락할 겁니다 | 이경민 대표 3부 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=1drnK0qnp3c",
-      "thumbnail_url": "https://i2.ytimg.com/vi/1drnK0qnp3c/hqdefault.jpg",
-      "published_at": "2026-12-08T09:30:04+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "stocks",
-        "commodities",
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        },
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "0X3F0p0Vi-Y",
-      "title": "트럼프 “북한 공격 개시” 곧 평양이 아수라장 된다 | 강철환 북한인권운동가 1부",
-      "source_url": "https://www.youtube.com/watch?v=0X3F0p0Vi-Y",
-      "thumbnail_url": "https://i1.ytimg.com/vi/0X3F0p0Vi-Y/hqdefault.jpg",
-      "published_at": "2026-12-08T08:30:37+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "USCdOirQWy8",
-      "title": "\"화끈하게 공개할게요\" 역대급 돈 벌 기회 왔습니다. 이 ETF만 죽어라 사 모으세요 | 배당머니 1부",
-      "source_url": "https://www.youtube.com/watch?v=USCdOirQWy8",
-      "thumbnail_url": "https://i2.ytimg.com/vi/USCdOirQWy8/hqdefault.jpg",
-      "published_at": "2026-12-08T08:30:00+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "etf"
-      ],
-      "topic_stances": [
-        {
-          "topic": "etf",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "eXyeFwpI7Ec",
-      "title": "극비리에 한국 찾은 러시아 곧 어마무시한 일 벌어진다 | 류한수 교수 3부",
-      "source_url": "https://www.youtube.com/watch?v=eXyeFwpI7Ec",
-      "thumbnail_url": "https://i2.ytimg.com/vi/eXyeFwpI7Ec/hqdefault.jpg",
-      "published_at": "2026-12-08T07:30:08+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "2aT-J15ACtA",
-      "title": "\"한국은행 충격 보고서 떴다\" 이 정도 자산 없으면 2027년 중산층 탈락입니다 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=2aT-J15ACtA",
-      "thumbnail_url": "https://i3.ytimg.com/vi/2aT-J15ACtA/hqdefault.jpg",
-      "published_at": "2026-12-08T07:00:08+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "bhP6jMHfbP8",
-      "title": "연봉 1억이어도 돈 모으기 어려운 이유 #김현우소장 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/shorts/bhP6jMHfbP8",
-      "thumbnail_url": "https://i3.ytimg.com/vi/bhP6jMHfbP8/hqdefault.jpg",
-      "published_at": "2026-12-08T06:45:28+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "YMKX9wOwmqU",
-      "title": "삼성전자 분위기 심상치 않다 곧 무시무시한 가격 나옵니다 | 이권희 대표 3부",
-      "source_url": "https://www.youtube.com/watch?v=YMKX9wOwmqU",
-      "thumbnail_url": "https://i2.ytimg.com/vi/YMKX9wOwmqU/hqdefault.jpg",
-      "published_at": "2026-12-08T06:30:03+00:00",
-      "channel_name": "달란트투자",
+      "video_id": "6VNVFXXpGe8",
+      "title": "반토막 난 주식, 지금 사면 부자될까? (박종훈의 지식한방)",
+      "description": "[얼리버드] 부의 역전을 이룰 ‘패권 자산’을 함께 찾는 1년\n👉 박종훈의 경제로드맵 2027 실전편\nhttps://fanding.me/econopunch_youtube\n\n\"부의 역전을 이끌 ‘AI 패권 자산’, \n박종훈과 매주 함께 찾습니다\"\n\n✅ 매주 월: 한 주 시장 정리 + 회원 질문 답변\n✅ 매주 수: 패권 자산을 더욱 깊게 파는 정규 로드맵 강의\n✅ 매월: 8가지 핵심 자산 총정리 브리핑\n✅ 수시 : 흔들리지 않도록 잡아줄 박종훈 레터\n\n무엇을, 언제 담을지, \n다가올 부의 역전 기회를 함께 준비하세요!\n\n※ 최근 주가 급락 원인과 대응책을 다룬 컬럼은 12월 7일 오후 6시에 공개됩니다. 그 시각에 맞춰 이 게시판이나 댓글창을 찾아오시면 됩니다.\n※ 1월 둘째주 개강 - 얼리버드 할인 모집중!\n※ 기존 수강생은 팬딩 공지의 전용 링크로 신청하세요\n\n✉️ 강연 및 협업 문의\neconopunch@gmail.com\n\n※ 본 영상은 경제와 금융시장에 대한 이해를 돕기 위한 교육·정보 콘텐츠입니다.\n본 채널 운영자는 금융위원회에 신고한 유사투자자문업자이며, 정식 금융투자업자가 아닙니다.\n개별 투자상담이나 투자자의 자금 운용은 할 수 없습니다.\n금융투자상품에 투자하면 원금 손실이 발생할 수 있으며, 그 손실은 투자자 본인에게 귀속됩니다.",
+      "source_url": "https://www.youtube.com/watch?v=6VNVFXXpGe8",
+      "thumbnail_url": "https://i3.ytimg.com/vi/6VNVFXXpGe8/hqdefault.jpg",
+      "published_at": "2026-12-05T10:05:27+00:00",
+      "channel_name": "박종훈의 지식한방",
       "topics": [
         "stocks"
       ],
@@ -682,729 +467,67 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "qp0zNVD3EUs",
-      "title": "이스라엘 최후의 날 오나. 싹다 밝혀진 네타냐후 사기극｜박현도 교수, 김정호 교수, 김대영 군사평론가, 김민석 특파원 특집",
-      "source_url": "https://www.youtube.com/watch?v=qp0zNVD3EUs",
-      "thumbnail_url": "https://i2.ytimg.com/vi/qp0zNVD3EUs/hqdefault.jpg",
-      "published_at": "2026-12-07T11:42:46+00:00",
-      "channel_name": "달란트투자",
+      "video_id": "d5xLIn-EAZ8",
+      "title": "환율 하락기 필수! 연 5% 확정이자 주는 달러연금 완벽 정리 (ft.김봉옥 이사)",
+      "description": "💡 연금 상담 문의\n◾️ 상담 번호: 📞 1800-3626 (연금박사 상담센터)\n\n\"달러 환율 떨어진 지금, 외화 자산 늘릴 적기일까요?\"\n미국 금리를 적용받아 연 5% 확정이자부터 비과세, 건보료 면제 혜택까지 누리는 달러연금을 공개합니다.\n목돈 운용부터 월 적립식까지, 내 상황에 딱 맞는 달러연금 수령액과 활용법을 비교해 드립니다.\n\n📌 전인구의 연금술사 시리즈 안내\n구독과 알림 설정을 하시면 노후를 바꾸는 연금의 기술을 놓치지 않고 받아보실 수 있습니다.\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n📥 [무료 배포] 전인구의 연금술사 연계 용어 정리집 (PDF)\n◾️ https://drive.google.com/drive/folders/13acF21mxnJlYNH3DnDFp_DgNA8U9gFnI?usp=drive_link\n\n#전인구 #연금박사 #김봉옥 #연금술사 #달러연금 #연5프로확정 #달러투자 #비과세연금 #건보료면제 #외화재테크",
+      "source_url": "https://www.youtube.com/watch?v=d5xLIn-EAZ8",
+      "thumbnail_url": "https://i1.ytimg.com/vi/d5xLIn-EAZ8/hqdefault.jpg",
+      "published_at": "2026-12-05T01:00:36+00:00",
+      "channel_name": "전인구경제연구소",
       "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "-cMZvRi8uH8",
-      "title": "\"내년 파멸적 하락 예고\" 집값 100% 폭락합니다. 15억에서 7억까지 거품 빠진다 | 이경민 대표 2부 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=-cMZvRi8uH8",
-      "thumbnail_url": "https://i2.ytimg.com/vi/-cMZvRi8uH8/hqdefault.jpg",
-      "published_at": "2026-12-07T11:30:33+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "T4W2cfBy7Hg",
-      "title": "LG에너지솔루션 해킹 쇼크에 주가 장중 -5.48% 급락… 재개 날짜는 아무도 모른다",
-      "source_url": "https://www.youtube.com/watch?v=T4W2cfBy7Hg",
-      "thumbnail_url": "https://i1.ytimg.com/vi/T4W2cfBy7Hg/hqdefault.jpg",
-      "published_at": "2026-12-07T11:00:07+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "g1zWkM_k0Oc",
-      "title": "“한국 개미들만 모른다” 미국 월가 움직임 심상치 않다. 코스피 뒤흔들 결정적 변수 | 유신익 박사 풀버전",
-      "source_url": "https://www.youtube.com/watch?v=g1zWkM_k0Oc",
-      "thumbnail_url": "https://i4.ytimg.com/vi/g1zWkM_k0Oc/hqdefault.jpg",
-      "published_at": "2026-12-07T10:30:30+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "qLFfXHnFH8Y",
-      "title": "\"667만명 추가로 더 내라는 정부\" 국민연금 또 충격개편, 살다살다 이런 발표는 처음입니다 | 김수한 연금컨설턴트 1부 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=qLFfXHnFH8Y",
-      "thumbnail_url": "https://i2.ytimg.com/vi/qLFfXHnFH8Y/hqdefault.jpg",
-      "published_at": "2026-12-07T10:00:36+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "anBocLi6Y_M",
-      "title": "삼성전자 기습 발표. 곧 인생 걸 기회 옵니다｜박진희 부장 풀버전",
-      "source_url": "https://www.youtube.com/watch?v=anBocLi6Y_M",
-      "thumbnail_url": "https://i2.ytimg.com/vi/anBocLi6Y_M/hqdefault.jpg",
-      "published_at": "2026-12-07T09:30:14+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "a4ISLqLggxk",
-      "title": "강남 아파트 폭락 급매 속출한다, 지금 절대 급하게 사지마라 (김효선 위원)",
-      "source_url": "https://www.youtube.com/watch?v=a4ISLqLggxk",
-      "thumbnail_url": "https://i2.ytimg.com/vi/a4ISLqLggxk/hqdefault.jpg",
-      "published_at": "2026-12-07T09:30:09+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "commodities",
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        },
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "-p7LjZUIaCQ",
-      "title": "2027년 한국 부동산 진짜 무서운게 옵니다 #제네시스박 #김경필 #돈쭐남",
-      "source_url": "https://www.youtube.com/shorts/-p7LjZUIaCQ",
-      "thumbnail_url": "https://i2.ytimg.com/vi/-p7LjZUIaCQ/hqdefault.jpg",
-      "published_at": "2026-12-07T09:02:05+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "KWCar1v_EMs",
-      "title": "삼전닉스 분위기 심상치 않다 앞으로 ‘이렇게’ 될겁니다 | 신동준 작가 2부",
-      "source_url": "https://www.youtube.com/watch?v=KWCar1v_EMs",
-      "thumbnail_url": "https://i4.ytimg.com/vi/KWCar1v_EMs/hqdefault.jpg",
-      "published_at": "2026-12-07T08:30:30+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "QuwjjeZLXuQ",
-      "title": "\"금리 인상, 집값은 비상\" 10억 싸게 내놔도 안 팔린다. 하우스푸어 곧 폭증합니다 | 이경민 대표 1부 #돈쭐남 #김경필",
-      "source_url": "https://www.youtube.com/watch?v=QuwjjeZLXuQ",
-      "thumbnail_url": "https://i2.ytimg.com/vi/QuwjjeZLXuQ/hqdefault.jpg",
-      "published_at": "2026-12-07T08:30:28+00:00",
-      "channel_name": "부티플 - 부의 배수를 높여라",
-      "topics": [
-        "commodities",
-        "interest_rate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        },
-        {
-          "topic": "interest_rate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCriq8I8GEESkQq0svX19oCw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/POp1_n41Xpv53ODlZnN8-0QkIHtbi3IYOiXVjjFXEpa4zzjs1ctErbjHmkOdDNNP0gLEAWFkvA=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "an3Z_SGmGCQ",
-      "title": "AI 속도 조절, 미국 혼자 하자는 거냐는 질문에 앤트로픽 CEO가 내놓은 답… 삼성전자·SK하이닉스 투자자가 먼저 알아야 할 이야기",
-      "source_url": "https://www.youtube.com/watch?v=an3Z_SGmGCQ",
-      "thumbnail_url": "https://i2.ytimg.com/vi/an3Z_SGmGCQ/hqdefault.jpg",
-      "published_at": "2026-12-07T08:02:42+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "stocks",
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "o2BUdLRvcj8",
-      "title": "2027년 부동산 대격변 시작된다, '이 지역' 10년 뒤 천지개벽 한다 (김효선 위원)",
-      "source_url": "https://www.youtube.com/watch?v=o2BUdLRvcj8",
-      "thumbnail_url": "https://i4.ytimg.com/vi/o2BUdLRvcj8/hqdefault.jpg",
-      "published_at": "2026-12-07T08:00:21+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "5x9VZuGdKSA",
-      "title": "우크라 군대 싹다 깔렸다. 러시아 본토 충격적인 근황｜조한범 박사 3부",
-      "source_url": "https://www.youtube.com/watch?v=5x9VZuGdKSA",
-      "thumbnail_url": "https://i2.ytimg.com/vi/5x9VZuGdKSA/hqdefault.jpg",
-      "published_at": "2026-12-07T07:30:14+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "4Phxwqr9lSQ",
-      "title": "“파운드리 주문 증가” 반도체 업계에 퍼진 TSMC, 삼성전자 소문｜김승철 본부장",
-      "source_url": "https://www.youtube.com/watch?v=4Phxwqr9lSQ",
-      "thumbnail_url": "https://i1.ytimg.com/vi/4Phxwqr9lSQ/hqdefault.jpg",
-      "published_at": "2026-12-07T06:30:14+00:00",
-      "channel_name": "달란트투자",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCBM86JVoHLqg9irpR2XKvGw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/JxAvKDUF8ZSIXDsdmq7iZWDp1d1jro9ld2KZi4LKtKg2nMP5VcAFLUkIRQv-vtGFxXIYcmWZOg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "6aMlCrVpMMQ",
-      "title": "$☆♤ 합법 미국 놀이터 23시간 개장 ♤☆$",
-      "source_url": "https://www.youtube.com/watch?v=6aMlCrVpMMQ",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6aMlCrVpMMQ/hqdefault.jpg",
-      "published_at": "2026-12-07T03:38:19+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "uY_B11eyxDA",
-      "title": "한국 아파트 싹다 물갈이 된다, 집값 내년부터 무서울 겁니다 (김효선 위원)",
-      "source_url": "https://www.youtube.com/watch?v=uY_B11eyxDA",
-      "thumbnail_url": "https://i2.ytimg.com/vi/uY_B11eyxDA/hqdefault.jpg",
-      "published_at": "2026-12-06T10:00:39+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "SQKqgTCBnio",
-      "title": "오픈AI·앤트로픽, 1970년대 밸리언트 추측 나란히 증명…오픈AI 기록엔 11월 6일",
-      "source_url": "https://www.youtube.com/watch?v=SQKqgTCBnio",
-      "thumbnail_url": "https://i4.ytimg.com/vi/SQKqgTCBnio/hqdefault.jpg",
-      "published_at": "2026-12-06T08:30:00+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "-iEk9fUQpLc",
-      "title": "현금 5천만원 '이 주식' 사세요, 내년까지 무섭게 오를겁니다 (백만개미 한세구)",
-      "source_url": "https://www.youtube.com/watch?v=-iEk9fUQpLc",
-      "thumbnail_url": "https://i2.ytimg.com/vi/-iEk9fUQpLc/hqdefault.jpg",
-      "published_at": "2026-12-06T07:00:29+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks",
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "SJE_IGZEKYE",
-      "title": "우리가 알던 일본은 이제 없다, 충격적인 일본 사회 어두운 민낯 (투트랙 이규환 대표 풀버전)",
-      "source_url": "https://www.youtube.com/watch?v=SJE_IGZEKYE",
-      "thumbnail_url": "https://i4.ytimg.com/vi/SJE_IGZEKYE/hqdefault.jpg",
-      "published_at": "2026-12-06T06:00:00+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Y62m7Vxh14U",
-      "title": "\"앤트로픽이 꺼낸 암호 문제\"… AI 학습이 늦어지면 반도체까지 대차게 흔들리는 이유",
-      "source_url": "https://www.youtube.com/watch?v=Y62m7Vxh14U",
-      "thumbnail_url": "https://i2.ytimg.com/vi/Y62m7Vxh14U/hqdefault.jpg",
-      "published_at": "2026-12-06T00:00:04+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "W5hWjH4yOCg",
-      "title": "비트코인 붕괴, 어떻게 해야 할까?",
-      "source_url": "https://www.youtube.com/watch?v=W5hWjH4yOCg",
-      "thumbnail_url": "https://i4.ytimg.com/vi/W5hWjH4yOCg/hqdefault.jpg",
-      "published_at": "2026-12-05T18:40:23+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "crypto"
-      ],
-      "topic_stances": [
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "5Jpsg45Yquw",
-      "title": "워렌 버핏 최고의 딜",
-      "source_url": "https://www.youtube.com/shorts/5Jpsg45Yquw",
-      "thumbnail_url": "https://i2.ytimg.com/vi/5Jpsg45Yquw/hqdefault.jpg",
-      "published_at": "2026-12-05T12:18:04+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "zFt1RrtuShI",
-      "title": "청약통장 해지 안하는 법",
-      "source_url": "https://www.youtube.com/shorts/zFt1RrtuShI",
-      "thumbnail_url": "https://i3.ytimg.com/vi/zFt1RrtuShI/hqdefault.jpg",
-      "published_at": "2026-12-05T12:17:50+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "5ptY8NvUvc4",
-      "title": "한국 아파트 부동산 비극 시작됐다, 일본 부동산 무너질 때와 똑같다 (이현훈 교수)",
-      "source_url": "https://www.youtube.com/watch?v=5ptY8NvUvc4",
-      "thumbnail_url": "https://i2.ytimg.com/vi/5ptY8NvUvc4/hqdefault.jpg",
-      "published_at": "2026-12-05T12:00:27+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "real_estate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "real_estate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "6oNrDqctXGM",
-      "title": "'이 주식' 왜 안 사는지 모르겠다, 결국 압도적인 황제주가 된다 (강정수 박사)",
-      "source_url": "https://www.youtube.com/watch?v=6oNrDqctXGM",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6oNrDqctXGM/hqdefault.jpg",
-      "published_at": "2026-12-05T11:00:28+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "CVTaooXMMjo",
-      "title": "모히또 한잔, 젓지 말고 흔들어서.",
-      "source_url": "https://www.youtube.com/watch?v=CVTaooXMMjo",
-      "thumbnail_url": "https://i4.ytimg.com/vi/CVTaooXMMjo/hqdefault.jpg",
-      "published_at": "2026-12-05T10:33:10+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "CuwacX5dmUg",
-      "title": "한국은행도 경고한 반도체 버블, 중산층, 서민부터 무너집니다 (이현훈 교수)",
-      "source_url": "https://www.youtube.com/watch?v=CuwacX5dmUg",
-      "thumbnail_url": "https://i4.ytimg.com/vi/CuwacX5dmUg/hqdefault.jpg",
-      "published_at": "2026-12-05T10:00:07+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "AjGbg_l8_Lk",
-      "title": "6년 동안 기다린 폭락장입니다, 속는 셈치고 한번만 해보세요 (전업투자자 김종봉 풀버전)",
-      "source_url": "https://www.youtube.com/watch?v=AjGbg_l8_Lk",
-      "thumbnail_url": "https://i2.ytimg.com/vi/AjGbg_l8_Lk/hqdefault.jpg",
-      "published_at": "2026-12-05T09:00:09+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "_OdAQ1Vt5ZY",
-      "title": "\"미 의회는 왜 젠슨 황을 11시간 넘게 추궁했나\"...쟁점은 중국으로 흘러간 엔비디아 칩이었다",
-      "source_url": "https://www.youtube.com/watch?v=_OdAQ1Vt5ZY",
-      "thumbnail_url": "https://i4.ytimg.com/vi/_OdAQ1Vt5ZY/hqdefault.jpg",
-      "published_at": "2026-12-05T08:00:10+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
-        {
-          "topic": "commodities",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "PXKDW9jELtg",
-      "title": "올해만 63억원 벌었습니다, 오전 9시 50분을 노리세요 (대왕개미 홍인기 풀버전)",
-      "source_url": "https://www.youtube.com/watch?v=PXKDW9jELtg",
-      "thumbnail_url": "https://i1.ytimg.com/vi/PXKDW9jELtg/hqdefault.jpg",
-      "published_at": "2026-12-05T07:45:21+00:00",
-      "channel_name": "김작가 TV",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCvil4OAt-zShzkKHsg9EQAw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_l79jFuRgya9MaP5m4cBZiYJatuLf7i4maG5TWjJ7Zu27E=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "pI9dA3SMiu4",
-      "title": "\"친절도 복리다\" 복리의 황제 버핏이 전한 인간 관계 명언",
-      "source_url": "https://www.youtube.com/watch?v=pI9dA3SMiu4",
-      "thumbnail_url": "https://i1.ytimg.com/vi/pI9dA3SMiu4/hqdefault.jpg",
-      "published_at": "2026-12-05T00:00:02+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "AHBvh11v4-o",
-      "title": "기업이 돈을 번다고 내 주식이 오를 것이라는 순진한 생각",
-      "source_url": "https://www.youtube.com/watch?v=AHBvh11v4-o",
-      "thumbnail_url": "https://i2.ytimg.com/vi/AHBvh11v4-o/hqdefault.jpg",
-      "published_at": "2026-12-04T11:16:39+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "4GYNpUbskS4",
-      "title": "AI 암호 발견 \"아직 다 말할 수 없다\" | 미 정부 성명 하루 만에 비트코인 5만 달러대",
-      "source_url": "https://www.youtube.com/watch?v=4GYNpUbskS4",
-      "thumbnail_url": "https://i1.ytimg.com/vi/4GYNpUbskS4/hqdefault.jpg",
-      "published_at": "2026-12-04T09:26:34+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "crypto",
         "fx"
       ],
       "topic_stances": [
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        },
         {
           "topic": "fx",
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "ggKCEx-cOrA",
-      "title": "존슨황 청문회 1줄 요약 : \"몰랐다.\"",
-      "source_url": "https://www.youtube.com/shorts/ggKCEx-cOrA",
-      "thumbnail_url": "https://i4.ytimg.com/vi/ggKCEx-cOrA/hqdefault.jpg",
-      "published_at": "2026-12-03T12:14:44+00:00",
-      "channel_name": "슈카월드",
+      "video_id": "VrbB7xYGSvg",
+      "title": "【미국 증시 오늘의 요약】엔비디아 7.8% 급락에 분기보고서(10-Q) 연기까지…  -  2026/12/04",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 04일 (금) 증시 요약",
+      "source_url": "https://www.youtube.com/watch?v=VrbB7xYGSvg",
+      "thumbnail_url": "https://i3.ytimg.com/vi/VrbB7xYGSvg/hqdefault.jpg",
+      "published_at": "2026-12-04T23:35:22+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
       "topics": [
-        "macro"
+        "stocks",
+        "technology"
       ],
       "topic_stances": [
         {
-          "topic": "macro",
+          "topic": "stocks",
           "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "6VvMoTf9Evc",
-      "title": "분양시장은 뜨거운데, 내 집 마련은 언제쯤 될까",
-      "source_url": "https://www.youtube.com/watch?v=6VvMoTf9Evc",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6VvMoTf9Evc/hqdefault.jpg",
-      "published_at": "2026-12-03T10:01:26+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "commodities"
-      ],
-      "topic_stances": [
+        },
         {
-          "topic": "commodities",
+          "topic": "technology",
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "nAyu8jLR464",
-      "title": "[속보효] 빅테크가 동시에 움직였다. PQC암호, AI시대의 Y2K인가?",
-      "source_url": "https://www.youtube.com/watch?v=nAyu8jLR464",
-      "thumbnail_url": "https://i3.ytimg.com/vi/nAyu8jLR464/hqdefault.jpg",
-      "published_at": "2026-12-03T09:51:54+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "nE7ZeWqz1HU",
-      "title": "주식시장은 버티기 힘든데 미국 경제는 괜찮다… 연준이 시장의 바람대로 움직이기 어려운 이유ㅣ김준영 iM증권 연구원 [풀영상]",
-      "source_url": "https://www.youtube.com/watch?v=nE7ZeWqz1HU",
-      "thumbnail_url": "https://i3.ytimg.com/vi/nE7ZeWqz1HU/hqdefault.jpg",
-      "published_at": "2026-12-03T08:13:57+00:00",
-      "channel_name": "이효석아카데미",
+      "video_id": "UMZBoky-ztw",
+      "title": "[26년 12월 04일 금]  오픈AI 매출 목표 미달 보도에 AI 관련주 급락 ｜ 비농업 취업자수, 실업률｜TSMC, 애리조나 시설 기공식 ｜  -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=UMZBoky-ztw",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UMZBoky-ztw/hqdefault.jpg",
+      "published_at": "2026-12-04T23:15:10+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
       "topics": [
         "stocks",
         "commodities",
-        "interest_rate"
+        "technology",
+        "macro"
       ],
       "topic_stances": [
         {
@@ -1416,58 +539,25 @@
           "stance": "neutral"
         },
         {
-          "topic": "interest_rate",
+          "topic": "technology",
           "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "Q1CYq6iOcKI",
-      "title": "워렌 버핏 옹이 남긴 말",
-      "source_url": "https://www.youtube.com/shorts/Q1CYq6iOcKI",
-      "thumbnail_url": "https://i2.ytimg.com/vi/Q1CYq6iOcKI/hqdefault.jpg",
-      "published_at": "2026-12-02T12:53:34+00:00",
-      "channel_name": "슈카월드",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
+        },
         {
           "topic": "macro",
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "M7PCOc7Tw14",
-      "title": "연말·연초까지 투자하신다면 이건 꼭 보셔야 합니다...FOMC·앤트로픽 매출·젠슨황 세 가지로 그려본 내년 초까지의 시나리오",
-      "source_url": "https://www.youtube.com/watch?v=M7PCOc7Tw14",
-      "thumbnail_url": "https://i2.ytimg.com/vi/M7PCOc7Tw14/hqdefault.jpg",
-      "published_at": "2026-12-02T11:11:13+00:00",
-      "channel_name": "이효석아카데미",
-      "topics": [
-        "interest_rate"
-      ],
-      "topic_stances": [
-        {
-          "topic": "interest_rate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
-    },
-    {
-      "video_id": "na5UR1_HQ-c",
-      "title": "전 세계 모든 AI가 달려들었지만, 풀리지 않은 문제",
-      "source_url": "https://www.youtube.com/watch?v=na5UR1_HQ-c",
-      "thumbnail_url": "https://i3.ytimg.com/vi/na5UR1_HQ-c/hqdefault.jpg",
-      "published_at": "2026-12-02T10:17:14+00:00",
-      "channel_name": "슈카월드",
+      "video_id": "4d1jRZP9Lek",
+      "title": "[월가아재] 삼전닉스 손실, 산 이유가 지금도 유효한지부터 점검해야 합니다 (대처법 1편)",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기:  https://valleyai.link/3as\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/3as\n\n00:00 삼전닉스 손실 앞에서\n01:11 가장 먼저 할 일\n02:26 단 하나의 북극성, 근거\n03:18 근거가 왜 중요한가\n05:10 근거가 불명확할 때\n05:53 반대로 가는 본능\n07:29 현시점 디폴트 시나리오\n08:28 평생 갈 투자 습관\n09:31 가치 있는 것과 시간\n11:00 투자 인생의 갈림길",
+      "source_url": "https://www.youtube.com/watch?v=4d1jRZP9Lek",
+      "thumbnail_url": "https://i1.ytimg.com/vi/4d1jRZP9Lek/hqdefault.jpg",
+      "published_at": "2026-12-04T10:59:36+00:00",
+      "channel_name": "월가아재의 과학적 투자",
       "topics": [
         "commodities"
       ],
@@ -1477,16 +567,552 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "zYZ8JkPaPZ4",
-      "title": "\"반도체가 쉬어가는 사이 화장품·전력주가 움직였다\"… 오르다 밀린 오늘 증시에서 눈여겨볼 변화",
-      "source_url": "https://www.youtube.com/watch?v=zYZ8JkPaPZ4",
-      "thumbnail_url": "https://i3.ytimg.com/vi/zYZ8JkPaPZ4/hqdefault.jpg",
-      "published_at": "2026-12-01T12:24:36+00:00",
-      "channel_name": "이효석아카데미",
+      "video_id": "QT9ED8rawtQ",
+      "title": "급등 급락 증시 고변동에도 걱정 없다? 고배당 반도체 투자법",
+      "description": "⭐️오늘 소개해드린 KIWOOM 미국반도체TOP10커버드콜ETF 보러가기!\nhttps://www.kiwoometf.com/service/invest/KO04020102T?kijaGubun=10&amp;kijaNo=728",
+      "source_url": "https://www.youtube.com/watch?v=QT9ED8rawtQ",
+      "thumbnail_url": "https://i2.ytimg.com/vi/QT9ED8rawtQ/hqdefault.jpg",
+      "published_at": "2026-12-04T08:31:50+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "stocks",
+        "technology",
+        "dividends"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        },
+        {
+          "topic": "dividends",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "gbdhnr4Q8Kk",
+      "title": "부동산 대세 하락이 시작입니다. 조심하세요(ft.한문도 교수 1부)",
+      "description": "#부동산 #하락 #매물 #세제개편안 #아파트 #집값 \n\n촬영날짜 : 2026년 12월 3일\n\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=gbdhnr4Q8Kk",
+      "thumbnail_url": "https://i4.ytimg.com/vi/gbdhnr4Q8Kk/hqdefault.jpg",
+      "published_at": "2026-12-04T01:06:05+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "real_estate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "real_estate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "fZh4LkpCCck",
+      "title": "【미국 증시 오늘의 요약】 젠슨 황 상원 청문회 통과 속 반도체 강세! 암호화 공포에 코인 급락·보안주 급등   -  2026/12/03",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 03일 (목) 증시 요약\n02:54 26년 12월 04일 (금) 주요 일정",
+      "source_url": "https://www.youtube.com/watch?v=fZh4LkpCCck",
+      "thumbnail_url": "https://i3.ytimg.com/vi/fZh4LkpCCck/hqdefault.jpg",
+      "published_at": "2026-12-03T22:55:38+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology",
+        "crypto"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        },
+        {
+          "topic": "crypto",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "Jdw0wFjEHiI",
+      "title": "[26년 12월 03일 목]  엔비디아 CEO, 상원 공개 청문회 ｜ AI발 보안 위협 우려에 암호화폐 급락 ｜실업수당, 서비스업 PMI ｜  -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=Jdw0wFjEHiI",
+      "thumbnail_url": "https://i3.ytimg.com/vi/Jdw0wFjEHiI/hqdefault.jpg",
+      "published_at": "2026-12-03T22:29:44+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology",
+        "crypto",
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        },
+        {
+          "topic": "crypto",
+          "stance": "neutral"
+        },
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "qgrbRp3fAHE",
+      "title": "무너지는 비트코인, 양자내성암호로 바꿔라 경고",
+      "description": "💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=qgrbRp3fAHE",
+      "thumbnail_url": "https://i2.ytimg.com/vi/qgrbRp3fAHE/hqdefault.jpg",
+      "published_at": "2026-12-03T11:02:03+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "crypto"
+      ],
+      "topic_stances": [
+        {
+          "topic": "crypto",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "8OqP5uCRxGM",
+      "title": "[월가아재] 0.5% 금리인상? 근데 그거보다 중요한 게 있다? (12월 FOMC 프리뷰)",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기:  https://valleyai.link/3as\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/3as\n\n00:00 연준은 왜 계속 올리나\n01:27 인상 경과와 12월 전망\n03:07 유가 충격과 수요 인플레\n04:28 연준이 본 AI 투자 수요\n06:23 AI 생산성과 그린스펀\n09:07 주가 하락, 수요 꺾을까\n11:13 긴축이 경기에 미칠 영향\n13:37 인상 폭보다 다음 신호\n16:30 12월 10일 관전 포인트\n19:14 한·미 동시 인상의 쟁점",
+      "source_url": "https://www.youtube.com/watch?v=8OqP5uCRxGM",
+      "thumbnail_url": "https://i1.ytimg.com/vi/8OqP5uCRxGM/hqdefault.jpg",
+      "published_at": "2026-12-03T11:01:36+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "TUmMu6NK7tg",
+      "title": "데드캣 바운스였나? 주가 급락의 진짜 이유 (박종훈의 지식한방)",
+      "description": "🔔 [1년 커리큘럼] 박종훈의 2027 경제로드맵 '실전 편'\n▶커리큘럼 보러가기 : \nhttps://fanding.me/econopunch_youtube        \n\n✅ 강의는 가입 시점에 관계없이, 2027년 12월 31일까지 무제한 수강 가능합니다.\n✅ 2027년 내 돈의 결정마다, 박종훈의 시야로! 지킬 때와 살 때를 함께 짚어갑니다.\n\n✉️ 강연 및 협업 문의\neconopunch@gmail.com\n\n※ 본 영상은 경제와 금융시장에 대한 이해를 돕기 위한 교육·정보 콘텐츠입니다.\n본 채널 운영자는 금융위원회에 신고한 유사투자자문업자이며, 정식 금융투자업자가 아닙니다.\n개별 투자상담이나 투자자의 자금 운용은 할 수 없습니다.\n금융투자상품에 투자하면 원금 손실이 발생할 수 있으며, 그 손실은 투자자 본인에게 귀속됩니다.",
+      "source_url": "https://www.youtube.com/watch?v=TUmMu6NK7tg",
+      "thumbnail_url": "https://i1.ytimg.com/vi/TUmMu6NK7tg/hqdefault.jpg",
+      "published_at": "2026-12-03T10:15:21+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "sIDhf9AWfXQ",
+      "title": "저평가 매력이 뛰어난 국내 알짜 분기배당주 TOP3",
+      "description": "탄탄한 현금흐름과 실적 성장을 바탕으로 뛰어난 저평가 매력을 갖춘 국내 분기배당주 TOP3(광주신세계, 폰드그룹, 삼성전자)의 핵심 사업과 재무, 배당 내역을 분석합니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=sIDhf9AWfXQ",
+      "thumbnail_url": "https://i4.ytimg.com/vi/sIDhf9AWfXQ/hqdefault.jpg",
+      "published_at": "2026-12-03T06:57:34+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "dividends"
+      ],
+      "topic_stances": [
+        {
+          "topic": "dividends",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "FhYOoFXcWiM",
+      "title": "【미국 증시 오늘의 요약】 젠슨 황 청문회 여파에 AI주 제동, 다우는 7연승   -  2026/12/02",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 02일 (수) 증시 요약\n02:13 26년 12월 03일 (목) 증시 요약",
+      "source_url": "https://www.youtube.com/watch?v=FhYOoFXcWiM",
+      "thumbnail_url": "https://i3.ytimg.com/vi/FhYOoFXcWiM/hqdefault.jpg",
+      "published_at": "2026-12-02T23:00:35+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "YmbokAjWpLw",
+      "title": "[26년 12월 02일 화]  '가치투자의 전설' 워런 버핏 별세｜ UBS, 테크&AI 컨퍼런스 ｜엔비디아 법무총괄 청문회 (비공개) ｜  -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=YmbokAjWpLw",
+      "thumbnail_url": "https://i2.ytimg.com/vi/YmbokAjWpLw/hqdefault.jpg",
+      "published_at": "2026-12-02T22:45:47+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "Y5QT5HjzQV8",
+      "title": "워런버핏 별세, 그의 가치투자 진짜 의미를 알려드립니다",
+      "description": "💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=Y5QT5HjzQV8",
+      "thumbnail_url": "https://i2.ytimg.com/vi/Y5QT5HjzQV8/hqdefault.jpg",
+      "published_at": "2026-12-02T03:36:37+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "d-u8K5tHv6M",
+      "title": "【미국 증시 오늘의 요약】 청문회 등판한 젠슨 황과 미 정부 지분 인수설…되살아난 AI 투심에 미 증시 3일 연속 반등   -  2026/12/01",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 01일 (화) 증시 요약\n03:46 26년 12월 02일 (수) 증시 요약",
+      "source_url": "https://www.youtube.com/watch?v=d-u8K5tHv6M",
+      "thumbnail_url": "https://i1.ytimg.com/vi/d-u8K5tHv6M/hqdefault.jpg",
+      "published_at": "2026-12-01T23:11:07+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "QA44lGfgc1s",
+      "title": "AI발 사이버 팬데믹 임박? 월가 천재 레오폴드의 섬뜩한 경고, 현실될까",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)https://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=QA44lGfgc1s",
+      "thumbnail_url": "https://i2.ytimg.com/vi/QA44lGfgc1s/hqdefault.jpg",
+      "published_at": "2026-12-01T11:58:18+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "hPOl4VKplbY",
+      "title": "[월가아재] 이미 바닥난 살림에 이자 부담까지, 지금 금리를 올리는 게 맞을까?",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기:  https://valleyai.link/3as\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/3as\n\n00:00 4% 성장과 세 번째 인상\n01:32 11월 금통위의 결정\n03:14 나빠진 체감 경기\n04:04 소득은 기업 이익으로\n06:38 한은이 본 세 가지 이유\n11:25 인상이 늦으면 생기는 일\n13:35 원화 강세의 득과 실\n16:10 부담은 누가, 언제 지나\n19:59 취약층 지원은 재정으로\n22:47 금리, 얼마나 더 오를까\n27:10 반도체·물가·환율 변수",
+      "source_url": "https://www.youtube.com/watch?v=hPOl4VKplbY",
+      "thumbnail_url": "https://i1.ytimg.com/vi/hPOl4VKplbY/hqdefault.jpg",
+      "published_at": "2026-12-01T10:34:31+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "jTqxdZgfdyo",
+      "title": "코스피 반등 속 모아가기 좋은 국내 월배당 커버드콜 ETF 6종 총정리",
+      "description": "코스피 반등 흐름 속에서 안정적인 현금흐름과 주가 상승 참여를 함께 노릴 수 있는 국내 상장 코스피200 및 반도체 월배당 커버드콜 ETF 6종을 핵심만 비교 정리했습니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=jTqxdZgfdyo",
+      "thumbnail_url": "https://i3.ytimg.com/vi/jTqxdZgfdyo/hqdefault.jpg",
+      "published_at": "2026-12-01T05:32:53+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "stocks",
+        "dividends",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "dividends",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "9L_pZIdg0B0",
+      "title": "최종 공포 테스트에 팔 사람은 다 팔았다? 조용한 산타랠리 시작될까",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)https://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=9L_pZIdg0B0",
+      "thumbnail_url": "https://i2.ytimg.com/vi/9L_pZIdg0B0/hqdefault.jpg",
+      "published_at": "2026-11-30T12:00:29+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "wGrJtQzNjOo",
+      "title": "20조로 증시 떠받치면 대출 금리 오르는 이유 (박종훈의 지식한방)",
+      "description": "🔔 [1년 커리큘럼] 박종훈의 2027 경제로드맵 '실전 편'\n▶커리큘럼 보러가기 : https://fanding.me/4lf30Zt               \n\n✅ 강의는 가입 시점에 관계없이, 2027년 12월 31일까지 무제한 수강 가능합니다.\n✅ 2027년 내 돈의 결정마다, 박종훈의 시야로! 지킬 때와 살 때를 함께 짚어갑니다.\n\n✉️ 강연 및 협업 문의\neconopunch@gmail.com\n\n※ 본 영상은 경제와 금융시장에 대한 이해를 돕기 위한 교육·정보 콘텐츠입니다.\n본 채널 운영자는 금융위원회에 신고한 유사투자자문업자이며, 정식 금융투자업자가 아닙니다.\n개별 투자상담이나 투자자의 자금 운용은 할 수 없습니다.\n금융투자상품에 투자하면 원금 손실이 발생할 수 있으며, 그 손실은 투자자 본인에게 귀속됩니다.",
+      "source_url": "https://www.youtube.com/watch?v=wGrJtQzNjOo",
+      "thumbnail_url": "https://i4.ytimg.com/vi/wGrJtQzNjOo/hqdefault.jpg",
+      "published_at": "2026-11-30T10:15:13+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "stocks",
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "qDkzWrj3E1Y",
+      "title": "앞으로 해운업계 큰 변화가 옵니다(ft.이대진 대표 2부)",
+      "description": "#원자재 #투자 #금 #철강 #선조 #선박 \n\n촬영날짜 : 2026년 11월 10일\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=qDkzWrj3E1Y",
+      "thumbnail_url": "https://i2.ytimg.com/vi/qDkzWrj3E1Y/hqdefault.jpg",
+      "published_at": "2026-11-30T04:39:47+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "R_iGn4e5EtE",
+      "title": "증안펀드 긴급회의 20조로 상향발표 하나?",
+      "description": "💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=R_iGn4e5EtE",
+      "thumbnail_url": "https://i3.ytimg.com/vi/R_iGn4e5EtE/hqdefault.jpg",
+      "published_at": "2026-11-30T01:28:40+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "z3omVEiYasA",
+      "title": "주가상승과 현금흐름을 동시에 잡는 월배당 ETF 포트폴리오",
+      "description": "한국 미국 배당성장주와 반도체 AI 커버드콜 ETF 4종을 조합해 매월 100만원의 현금흐름을 만드는 현실적인 월배당 포트폴리오와 투자성향별 비중을 분석합니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=z3omVEiYasA",
+      "thumbnail_url": "https://i3.ytimg.com/vi/z3omVEiYasA/hqdefault.jpg",
+      "published_at": "2026-11-29T08:04:40+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "dividends",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "dividends",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "j8EaDcK7Hc4",
+      "title": "다음 상승장은 이 주식들이 이끈다? 돈 버는 AI 주식들 한 번에 투자하는 법",
+      "description": "🥭 이제는 AI가 돈 버는 시대, '한국판 MANGOS'! ‘ACE 미국AI TOP6 Plus (종목코드 0279G0)’\n자세히 알아보기 : https://blog.naver.com/aceetf/224491789981",
+      "source_url": "https://www.youtube.com/watch?v=j8EaDcK7Hc4",
+      "thumbnail_url": "https://i3.ytimg.com/vi/j8EaDcK7Hc4/hqdefault.jpg",
+      "published_at": "2026-11-28T09:41:53+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "jSM8ynU4sw0",
+      "title": "연준의 도박, 금리 올려 금리 잡겠다고? (박종훈의 지식한방)",
+      "description": "이 영상은 11월 23일 팬딩에서 공개한 강의입니다. 지금 시장에 꼭 필요한 얘기라, 경제로드맵 강의 한 편을 특별히 공개합니다\n🔔 [1년 커리큘럼] 박종훈의 2027 경제로드맵 '실전 편'\n▶커리큘럼 보러가기 : https://fanding.me/4lf30Zt               \n\n✅ 강의는 가입 시점에 관계없이, 2027년 12월 31일까지 무제한 수강 가능합니다.\n✅ 2027년 내 돈의 결정마다, 박종훈의 시야로! 지킬 때와 살 때를 함께 짚어갑니다.\n\n\n✉️ 강연 및 협업 문의\neconopunch@gmail.com\n\n※ 본 영상은 경제와 금융시장에 대한 이해를 돕기 위한 교육·정보 콘텐츠입니다.\n본 채널 운영자는 금융위원회에 신고한 유사투자자문업자이며, 정식 금융투자업자가 아닙니다.\n개별 투자상담이나 투자자의 자금 운용은 할 수 없습니다.\n금융투자상품에 투자하면 원금 손실이 발생할 수 있으며, 그 손실은 투자자 본인에게 귀속됩니다.",
+      "source_url": "https://www.youtube.com/watch?v=jSM8ynU4sw0",
+      "thumbnail_url": "https://i3.ytimg.com/vi/jSM8ynU4sw0/hqdefault.jpg",
+      "published_at": "2026-11-28T08:00:03+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "CpxouJvVYd0",
+      "title": "실적과 주가의 괴리가 커진 국내 고성장주 TOP3",
+      "description": "AI 인프라 투자 확대로 2027~2028년 영업이익 추정치가 가파르게 상향되고 있는 국내 저평가 성장주 TOP3(삼성전기, 대덕전자, 네오티스)의 핵심 수혜 구조와 밸류에이션을 정리했습니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=CpxouJvVYd0",
+      "thumbnail_url": "https://i4.ytimg.com/vi/CpxouJvVYd0/hqdefault.jpg",
+      "published_at": "2026-11-27T12:05:47+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "8WXUg04sqKg",
+      "title": "미국주식 적립식 투자 이걸로 고민 끝? 미국 주요 지수 한번에 투자하는 법",
+      "description": "⭐️미국 3개 지수 ETF를 한번에 모아서 투자해주는 ETF 알아보기!\nhttps://blog.naver.com/m_invest/224489658831",
+      "source_url": "https://www.youtube.com/watch?v=8WXUg04sqKg",
+      "thumbnail_url": "https://i1.ytimg.com/vi/8WXUg04sqKg/hqdefault.jpg",
+      "published_at": "2026-11-27T10:06:52+00:00",
+      "channel_name": "소수몽키",
       "topics": [
         "stocks"
       ],
@@ -1496,16 +1122,57 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCxvdCnvGODDyuvnELnLkQWw",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/GZorXpbNosUQkhi32M8ejQ8V_pA_K_szZpr9ELJQDOKep4UiSeMNjPWMDf5Js958fngLQGQWSg=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
     },
     {
-      "video_id": "zkoopvF5vL0",
-      "title": "테슬라와의 기술 격차 따라잡을 수 있을까?",
-      "source_url": "https://www.youtube.com/watch?v=zkoopvF5vL0",
-      "thumbnail_url": "https://i3.ytimg.com/vi/zkoopvF5vL0/hqdefault.jpg",
-      "published_at": "2026-12-01T09:48:33+00:00",
-      "channel_name": "슈카월드",
+      "video_id": "EdpM-PgR4No",
+      "title": "[월가아재] 2027년 월가아재 전망: 하반기에 코스닥 매수 기회를 주목하라",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기:  https://valleyai.link/3as\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/3as\n\n00:00 27·28년 시장 뷰\n00:27 투자 조언이 아닌 이유\n04:04 2026년 뷰 돌아보기\n06:35 연준에서 정부의 시대로\n09:18 선거 사이클과 하락 신호\n13:22 27년 정치 사이클\n16:50 AI 혁명의 사이클\n18:59 워시의 연준\n20:44 첫 대응, 현금 확보\n22:10 골드와 실물자산\n24:19 신규 가입 마감 안내\n25:21 시카고에서 창업까지\n30:26 집단지성 실험의 발견\n35:17 프로그램과 가입 조건\n41:45 투자 비서와 Epsilon",
+      "source_url": "https://www.youtube.com/watch?v=EdpM-PgR4No",
+      "thumbnail_url": "https://i2.ytimg.com/vi/EdpM-PgR4No/hqdefault.jpg",
+      "published_at": "2026-11-26T12:12:23+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "HqQsZiSJFI8",
+      "title": "이번 하락장 이후 올라갈 주식은 정해졌다? 기회가 될 주식들의 특징",
+      "description": "⭐️오늘 영상에서 소개해드린 RISE 미국초대형주TOP10 ETF\n매수 인증하고 이벤트 참여하기!\nhttps://www.riseetf-event.com/event42\n📘장기 투자라면, 어떤 계좌에 담을지도 중요하니까!\nRISE ETF : 내 연금 사용설명서\nhttps://kbam.co.kr/pension/guide/pension-guide-2026",
+      "source_url": "https://www.youtube.com/watch?v=HqQsZiSJFI8",
+      "thumbnail_url": "https://i1.ytimg.com/vi/HqQsZiSJFI8/hqdefault.jpg",
+      "published_at": "2026-11-26T08:06:28+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "FoZGuT5uAO4",
+      "title": "갑자기 생필품 패닉 바잉에 들어간 미국인들? 음모론일까 경고 신호일까",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)https://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=FoZGuT5uAO4",
+      "thumbnail_url": "https://i3.ytimg.com/vi/FoZGuT5uAO4/hqdefault.jpg",
+      "published_at": "2026-11-25T11:54:28+00:00",
+      "channel_name": "소수몽키",
       "topics": [
         "macro"
       ],
@@ -1515,8 +1182,528 @@
           "stance": "neutral"
         }
       ],
-      "channel_id": "UCsJ6RuBiTVWRX156FVbeaGg",
-      "channel_avatar_url": "https://yt3.googleusercontent.com/ytc/AIdro_kqf6MgVU6c8LWzVAVqpggLLS4bTxdKe_aiQzM17HsqRhk=s900-c-k-c0x00ffffff-no-rj"
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "3jzJq8c-mjQ",
+      "title": "[월가아재] AI 주식 다시 쓸어 담았다? 아셴브레너 펀드 13F가 말해주는 것",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기: https://valleyai.link/pil\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/pil\n\n00:00 흔들린 시장과 13F\n01:39 아셴브레너 92% 급감\n05:23 남은 주식, 샤론AI 하나\n08:48 5억 달러 매입과 워런트\n11:33 엔비디아 보증에 건 베팅\n14:30 시장이 본 샤론AI 가치\n16:22 청산 루머와 앤트로픽 지분\n19:12 드러켄밀러의 반도체 정리\n23:36 새로 늘린 시게이트·유니티\n25:58 발언으로 맞춰 본 13F\n27:22 주식은 롱도 숏도 아니다\n29:33 인프라 끝물과 금리 우려\n33:21 칩 대신 하드디스크\n35:00 9월 이후 듀케인 성과\n37:08 자본 보전에 무게, 관망",
+      "source_url": "https://www.youtube.com/watch?v=3jzJq8c-mjQ",
+      "thumbnail_url": "https://i4.ytimg.com/vi/3jzJq8c-mjQ/hqdefault.jpg",
+      "published_at": "2026-11-24T10:12:00+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "2O2Zf9m0Pw8",
+      "title": "결국 증시 바닥은 트럼프의 입에서 나온다? 트럼프 1기 평행이론 적중할까",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)https://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=2O2Zf9m0Pw8",
+      "thumbnail_url": "https://i3.ytimg.com/vi/2O2Zf9m0Pw8/hqdefault.jpg",
+      "published_at": "2026-11-24T10:09:13+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "xfgfzDYJxGU",
+      "title": "최근 6개월 국내증시에서 가장 잘 버틴 ETF TOP3 vs 가장 많이 하락한 ETF TOP3",
+      "description": "최근 6개월 국내증시 하락장에서 가장 잘 버틴 ETF 3종과 가장 많이 하락한 ETF 3종의 지수 산출 방식과 구성종목을 비교 분석합니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=xfgfzDYJxGU",
+      "thumbnail_url": "https://i1.ytimg.com/vi/xfgfzDYJxGU/hqdefault.jpg",
+      "published_at": "2026-11-23T13:08:40+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "stocks",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "6amgLtc9IgU",
+      "title": "나스닥-20%, 엔비디아 -48% 극단적 공포 구간에 진입한 증시, 기회일까",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)\nhttps://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=6amgLtc9IgU",
+      "thumbnail_url": "https://i3.ytimg.com/vi/6amgLtc9IgU/hqdefault.jpg",
+      "published_at": "2026-11-23T13:02:23+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "Q0bSxAG_pTI",
+      "title": "다들 바닥이라더니 주가는 왜 또 폭락했나? (박종훈의 지식한방)",
+      "description": "✉️ 강연 및 협업 문의\neconopunch@gmail.com\n\n클로드를 만든 앤스로픽이 사상 최대 규모로 상장한 날, 미국 증시는 왜 떨어졌을까요?\n역사적인 상장 사례를 통해, 새 주식을 살 돈이 어디서 왔고 어떤 주식이 밀렸는지 살펴봅니다.\n앤스로픽 주식을 직접 사지 않아도, 지수 편입을 통해 내 ETF에 담길 수 있는 이유까지 짚어봅니다.\n\n※ 본 영상은 경제와 금융시장에 대한 이해를 돕기 위한 교육·정보 콘텐츠입니다.\n본 채널 운영자는 금융위원회에 신고한 유사투자자문업자이며, 정식 금융투자업자가 아닙니다.\n개별 투자상담이나 투자자의 자금 운용은 할 수 없습니다.\n금융투자상품에 투자하면 원금 손실이 발생할 수 있으며, 그 손실은 투자자 본인에게 귀속됩니다.",
+      "source_url": "https://www.youtube.com/watch?v=Q0bSxAG_pTI",
+      "thumbnail_url": "https://i2.ytimg.com/vi/Q0bSxAG_pTI/hqdefault.jpg",
+      "published_at": "2026-11-21T06:45:30+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "pKwQ0owNHK0",
+      "title": "연말 배당 시즌 전 반드시 점검해야 할 국내 고배당주 4선",
+      "description": "티쓰리, 블랙야크아이앤씨, DSR제강, 아이스크림미디어 등 국내 고배당주 4종목의 2026년 3분기 실적 추이와 핵심 투자지표를 비교 분석합니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=pKwQ0owNHK0",
+      "thumbnail_url": "https://i1.ytimg.com/vi/pKwQ0owNHK0/hqdefault.jpg",
+      "published_at": "2026-11-19T13:09:12+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "dividends"
+      ],
+      "topic_stances": [
+        {
+          "topic": "dividends",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "_HKbEOD-fd8",
+      "title": "앤트로픽 상장 후 투자법 달라져야 한다? AI 다음 사이클의 승자들 잡는 법",
+      "description": "⭐️오늘 소개해드린 TIGER 글로벌 LLM 액티브 ETF 더 알아보기! https://blog.naver.com/m_invest/224475807006",
+      "source_url": "https://www.youtube.com/watch?v=_HKbEOD-fd8",
+      "thumbnail_url": "https://i4.ytimg.com/vi/_HKbEOD-fd8/hqdefault.jpg",
+      "published_at": "2026-11-19T09:23:01+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "tw9Esib5hvU",
+      "title": "[월가아재] 젠슨 황 죽이기에 나선 세력? 매파 vs 비둘기파",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기: https://valleyai.link/pil\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/pil\n\n00:00 스캔들 뒤 미중 칩 전쟁\n02:21 보도와 스파이 의혹\n04:07 메가스피드 칩 우회 의혹\n06:10 칩 규제와 희토류 맞대응\n11:55 교환의 중개인 젠슨 황\n13:30 엔터티 리스트 논란\n16:43 원격 접근과 7개국 규칙\n21:21 의회가 추진하는 세 법안\n25:57 의회와 백악관 줄다리기\n29:34 강경론 뒤의 두 가설\n32:38 중국의 대응과 1월 10일\n36:22 국산 칩 압박과 기업 수요\n39:56 엔비디아가 받는 영향\n44:45 12월 분수령과 일정",
+      "source_url": "https://www.youtube.com/watch?v=tw9Esib5hvU",
+      "thumbnail_url": "https://i1.ytimg.com/vi/tw9Esib5hvU/hqdefault.jpg",
+      "published_at": "2026-11-19T08:35:38+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "WU8ZEWNc_gc",
+      "title": "침체된 국내증시, 조정 속에서 모아가야 할 액티브 ETF 4가지",
+      "description": "침체된 국내 증시에서 단기 조정을 기회로 모아가기 좋은 핵심 액티브 ETF 4가지의 구성종목, 보수, 수익률을 한눈에 비교 분석합니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=WU8ZEWNc_gc",
+      "thumbnail_url": "https://i4.ytimg.com/vi/WU8ZEWNc_gc/hqdefault.jpg",
+      "published_at": "2026-11-17T09:57:13+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "stocks",
+        "etf",
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        },
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "tC5WHtU-XjA",
+      "title": "자사주를 꾸준히 소각하는 진짜 주주환원 주식 TOP4",
+      "description": "발행주식 수를 꾸준히 줄이며 실질적인 주주가치 상승을 증명한 국내 대표 주주환원 기업 TOP4(KT&amp;G, 메리츠금융지주, 백산, KB금융)의 환원 정책과 핵심 실적을 분석합니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=tC5WHtU-XjA",
+      "thumbnail_url": "https://i1.ytimg.com/vi/tC5WHtU-XjA/hqdefault.jpg",
+      "published_at": "2026-11-15T06:46:47+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "KTuWalQBtkw",
+      "title": "[월가아재] 앤트로픽이 10년 안에 아마존을 넘을 수 있을까? 역사상 최대의 상장 이벤트",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기: https://valleyai.link/pil\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/pil\n\n00:00 앤트로픽 공모가, 비싼가\n03:05 상장 주식 수와 희석\n04:59 다모다란의 세 가지 가정\n09:40 지분가치, 낙관과 비관\n12:37 골드만삭스 전망과 PSR\n15:13 강세론, 매출과 해자\n16:31 컴퓨트 약정, 부채일까\n19:40 630억 달러 칩 금융\n23:34 주식보상과 주주 몫\n25:41 지배구조 디스카운트\n29:37 어떤 전제에 동의하나\n31:34 한 달 새 바뀐 기업가치\n32:38 따로 움직이는 가치·가격",
+      "source_url": "https://www.youtube.com/watch?v=KTuWalQBtkw",
+      "thumbnail_url": "https://i4.ytimg.com/vi/KTuWalQBtkw/hqdefault.jpg",
+      "published_at": "2026-11-14T04:36:04+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "BiF09T7Lq9g",
+      "title": "젠슨황 스캔들, 단기 호재, 장기 악재 (박종훈의 지식한방)",
+      "description": "✉️ 강연 및 협업 문의\neconopunch@gmail.com",
+      "source_url": "https://www.youtube.com/watch?v=BiF09T7Lq9g",
+      "thumbnail_url": "https://i3.ytimg.com/vi/BiF09T7Lq9g/hqdefault.jpg",
+      "published_at": "2026-11-13T10:50:10+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "sDf7592ApCg",
+      "title": "무조건 고배당만 담으면 망합니다, 주가 성장과 월 100만원 동시에 잡는 ETF 4종 조합",
+      "description": "국내상장 ETF 4종(PLUS 고배당주, TIGER 200커버드콜액티브, KODEX 미국배당커버드콜액티브, RISE 미국AI밸류체인데일리고정커버드콜) 조합으로 세후 연 10.19% 분배율과 매월 100만원 현금흐름을 만드는 최적의 비중 및 계좌 배치 전략을 정리했습니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=sDf7592ApCg",
+      "thumbnail_url": "https://i4.ytimg.com/vi/sDf7592ApCg/hqdefault.jpg",
+      "published_at": "2026-11-13T06:20:32+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "dividends",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "dividends",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "UGoYJKMIPhk",
+      "title": "AI 시대 포트폴리오에 넣으면 좋을 국내 상장 ETF TOP 3 정리",
+      "description": "AI 시대에 포트폴리오에 담아두면 좋을 국내 상장 AI ETF 3종(TIME 글로벌AI인공지능액티브, RISE 미국AI밸류체인TOP3Plus, RISE 미국AI밸류체인데일리고정커버드콜)의 핵심 구조와 수익률 성과, 장단점을 꼼꼼하게 비교 분석해 드립니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=UGoYJKMIPhk",
+      "thumbnail_url": "https://i2.ytimg.com/vi/UGoYJKMIPhk/hqdefault.jpg",
+      "published_at": "2026-11-11T11:22:10+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "technology",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "DQ4ThXA8GuE",
+      "title": "상승장 소외 없이 월배당 챙기는 액티브 커버드콜 ETF 조합",
+      "description": "코스피 상승 참여와 월 2회 비과세 배당 현금흐름을 동시에 잡는 TIGER 200커버드콜액티브 및 TIGER 배당커버드콜액티브 ETF 조합 전략을 알아봅니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
+      "source_url": "https://www.youtube.com/watch?v=DQ4ThXA8GuE",
+      "thumbnail_url": "https://i1.ytimg.com/vi/DQ4ThXA8GuE/hqdefault.jpg",
+      "published_at": "2026-11-09T03:44:46+00:00",
+      "channel_name": "나숲의 국내주식",
+      "topics": [
+        "dividends",
+        "etf"
+      ],
+      "topic_stances": [
+        {
+          "topic": "dividends",
+          "stance": "neutral"
+        },
+        {
+          "topic": "etf",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCHxryK4EYnObQeoT76smC9A",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "vNeSr5ZRIc8",
+      "title": "코스피 45% 폭락, 이제 주가는 어떻게 되나 (박종훈의 지식한방)",
+      "description": "✉️ 강연 및 협업 문의\neconopunch@gmail.com",
+      "source_url": "https://www.youtube.com/watch?v=vNeSr5ZRIc8",
+      "thumbnail_url": "https://i3.ytimg.com/vi/vNeSr5ZRIc8/hqdefault.jpg",
+      "published_at": "2026-11-07T09:30:10+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "G-nU0m4athY",
+      "title": "[월가아재] 역사상 최대의 상장, 앤트로픽 상장에 대한 모든 것 | 11월 12일 월가아재 특강",
+      "description": "역사상 최대의 상장, 앤트로픽 상장에 대한 모든 것 | 11월 12일 월가아재 특강 (11/12)\n지금 바로 확인하기: https://valleyai.link/anthropic\n \nClaude를 만드는 앤트로픽이 증권신고서를 냈습니다.\n곧 공모가 범위가 나오고, 보도대로라면 이달 안에 거래가 시작됩니다.\n헤드라인만 보고 넘기기엔 아까운 이슈, 신고서 원문으로 함께 짚어 보겠습니다.\n\n[11/12 라이브 특강 구성]\n 1부 - 신고서 핵심: 비싼 주가를 설득해야 하는데 신고서는 담백하다? 앤트로픽이 정말 신경 쓰는 부분\n 2부 - 가격: 월가 전문가들의 진단은 왜 정반대로 엇갈릴까? 각자 무엇을 믿고 있나?\n 3부 - 내 AI 주식: 앤트로픽이 잘되면, 내가 들고 있는 AI 주식에도 좋은 소식일까?\n\n[이번 특강이 다른 이유]\n 원문 분석: 증권신고서 전문을 한 줄 한 줄 직접 읽고 정리한 리포트 기반\n 라이브 Q&amp;A: 밸리 회원 대상 실시간 진행\n 밸리 독점: 유튜브에는 1부만, 2부와 3부는 밸리에서만 공개\n\n일시: 2026년 11월 12일 (수) 오후 7시\n참여: Valley 회원 대상 라이브\n신청하기: https://valleyai.link/anthropic\n\nAI 한복판에 있는 회사가 처음으로 가격을 정하는 순간, 찬찬히 함께 살펴보겠습니다.",
+      "source_url": "https://www.youtube.com/watch?v=G-nU0m4athY",
+      "thumbnail_url": "https://i4.ytimg.com/vi/G-nU0m4athY/hqdefault.jpg",
+      "published_at": "2026-11-06T11:39:59+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "aWARtvNi4GQ",
+      "title": "[월가아재] 칩 이후엔 어디일까? AI로 번 돈이 흘러갈 곳은 따로 있습니다",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기: https://valleyai.link/pil\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/pil\n\n00:00 AI가 생활비를 낮출까\n02:31 싸진 것과 비싸진 것\n05:03 보몰의 비용병\n07:36 면허와 인허가의 벽\n08:48 AI 튜터와 교사 수\n12:07 쓰이지 않는 의료 AI\n15:23 AI 처방과 주 규제\n17:46 집값과 땅의 한계\n20:35 AI 낙관론의 빈틈\n21:34 돈은 병목으로 흐른다",
+      "source_url": "https://www.youtube.com/watch?v=aWARtvNi4GQ",
+      "thumbnail_url": "https://i2.ytimg.com/vi/aWARtvNi4GQ/hqdefault.jpg",
+      "published_at": "2026-11-05T08:11:00+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "WGvwNq5b4yE",
+      "title": "[월가아재] 중간선거 이후엔 미국주식 어떻게 되나? 시나리오 총정리",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기: https://valleyai.link/pil\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/pil\n\n00:00 인트로\n00:57 FOMC 리뷰 & 시장 상황\n04:20 국채 금리와 재정 정책\n07:13 중간선거 판세 분석\n09:45 개표 당일 변동성 체크\n12:18 핵심 지표: 금리 & 리펀딩\n15:35 선거와 무관한 변수들\n17:09 의회 메커니즘과 한계\n21:43 시나리오 1: 민주당 하원\n23:50 셧다운 리스크 & 부채 한도\n27:46 하원 권한과 영향 섹터\n31:00 부채 한도 & 헬스케어\n34:45 상원 판세 & 연준 인준권\n36:39 시나리오 2: 공화당 양원\n37:45 국채 발행 & 업종별 영향\n39:03 요약 및 향후 일정",
+      "source_url": "https://www.youtube.com/watch?v=WGvwNq5b4yE",
+      "thumbnail_url": "https://i4.ytimg.com/vi/WGvwNq5b4yE/hqdefault.jpg",
+      "published_at": "2026-11-03T10:54:47+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "QePWyuBAS9E",
+      "title": "최악의 폭락장에서도 내 돈을 지키는 방법 (박종훈의 지식한방)",
+      "description": "✉️ 강연 및 협업 문의\neconopunch@gmail.com",
+      "source_url": "https://www.youtube.com/watch?v=QePWyuBAS9E",
+      "thumbnail_url": "https://i2.ytimg.com/vi/QePWyuBAS9E/hqdefault.jpg",
+      "published_at": "2026-10-31T10:45:19+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "uiG6TJFKmvY",
+      "title": "빚더미에 중독된 나라, 결국 이렇게 무너진다 (박종훈의 지식한방)",
+      "description": "가짜돈 진짜부 구매링크\n교보문고: https://product.kyobobook.co.kr/detail/S000221580226\n예스24: https://www.yes24.com/product/goods/197772287\n알라딘: https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403845775\n영풍문고: https://www.ypbooks.co.kr/books/202610080689933220\n✉️ 강연 및 협업 문의\neconopunch@gmail.com",
+      "source_url": "https://www.youtube.com/watch?v=uiG6TJFKmvY",
+      "thumbnail_url": "https://i2.ytimg.com/vi/uiG6TJFKmvY/hqdefault.jpg",
+      "published_at": "2026-10-18T04:00:10+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "R4K0qIgCK9Y",
+      "title": "부동산 불패의 비밀, 값싼 돈이 끝났다 (박종훈의 지식한방)",
+      "description": "가짜돈 진짜부 구매링크\n교보문고: https://product.kyobobook.co.kr/detail/S000221580226\n예스24: https://www.yes24.com/product/goods/197772287\n알라딘: https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403845775\n영풍문고: https://www.ypbooks.co.kr/books/202610080689933220\n\n✉️ 강연 및 협업 문의\neconopunch@gmail.com",
+      "source_url": "https://www.youtube.com/watch?v=R4K0qIgCK9Y",
+      "thumbnail_url": "https://i3.ytimg.com/vi/R4K0qIgCK9Y/hqdefault.jpg",
+      "published_at": "2026-10-17T11:15:12+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "real_estate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "real_estate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "idn71TczNok",
+      "title": "AI 큰손들의 경고, 이제는 반도체보다 돈이 문제다 (박종훈의 지식한방)",
+      "description": "가짜돈 진짜부 구매링크\n교보문고: https://product.kyobobook.co.kr/detail/S000221580226\n예스24: https://www.yes24.com/product/goods/197772287\n알라딘: https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403845775\n영풍문고: https://www.ypbooks.co.kr/books/202610080689933220\n✉️ 강연 및 협업 문의\neconopunch@gmail.com",
+      "source_url": "https://www.youtube.com/watch?v=idn71TczNok",
+      "thumbnail_url": "https://i2.ytimg.com/vi/idn71TczNok/hqdefault.jpg",
+      "published_at": "2026-10-14T10:15:26+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "hTRG4ehA6NU",
+      "title": "한국 증시 또 급락, 언제 반등할까? (박종훈의 지식한방)",
+      "description": "가짜돈 진짜부 구매링크\n교보문고: https://product.kyobobook.co.kr/detail/S000221580226\n예스24: https://www.yes24.com/product/goods/197772287\n알라딘: https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=403845775\n영풍문고: https://www.ypbooks.co.kr/books/202610080689933220\n\n✉️ 강연 및 협업 문의\neconopunch@gmail.com",
+      "source_url": "https://www.youtube.com/watch?v=hTRG4ehA6NU",
+      "thumbnail_url": "https://i1.ytimg.com/vi/hTRG4ehA6NU/hqdefault.jpg",
+      "published_at": "2026-10-12T11:30:18+00:00",
+      "channel_name": "박종훈의 지식한방",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
     }
   ]
 }

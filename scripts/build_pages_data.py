@@ -15,7 +15,9 @@ OUT_PATH = ROOT / "docs" / "data" / "latest.json"
 
 TOPIC_RULES = {
     "stocks": [r"주식", r"증시", r"코스피", r"코스닥", r"s&p", r"나스닥", r"다우", r"삼성전자"],
-    "commodities": [r"원자재", r"금\b", r"은\b", r"구리", r"유가", r"wti", r"브렌트"],
+    "commodities": [r"원자재", r"(?<![가-힣])금(?:값|가격|시세|선물|현물|\b)", r"(?<![가-힣])은(?:값|가격|시세|선물|현물)", r"구리", r"유가", r"wti", r"브렌트"],
+    "technology": [r"기술주", r"반도체", r"엔비디아", r"하이닉스", r"인공지능", r"(?<![a-z])ai(?![a-z])", r"소프트웨어"],
+    "dividends": [r"배당", r"분배금", r"커버드콜"],
     "crypto": [r"비트코인", r"이더리움", r"코인", r"암호화폐", r"btc", r"eth"],
     "etf": [r"etf"],
     "fx": [r"환율", r"달러", r"원화", r"엔화", r"외환", r"fx"],
@@ -86,16 +88,12 @@ def infer_topics(title: str) -> list[str]:
 
 def parse_feed(channel_id: str) -> list[dict]:
     url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
-    try:
-        r = requests.get(
-            url, 
-            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"},
-            timeout=15
-        )
-        feed = feedparser.parse(r.content)
-    except Exception:
-        feed = feedparser.parse(url)
-        
+    response = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
+    response.raise_for_status()
+    feed = feedparser.parse(response.content)
+    if not feed.entries:
+        raise ValueError(f"No video entries for {channel_id}")
+
     rows: list[dict] = []
 
     for e in feed.entries[:12]:
@@ -111,6 +109,9 @@ def parse_feed(channel_id: str) -> list[dict]:
         if media_thumbnail:
             thumb = media_thumbnail[0].get("url")
 
+        if not re.fullmatch(r"[\w-]{11}", video_id, flags=re.ASCII) or not title or not published:
+            continue
+
         topics = infer_topics(title)
         topic_stances = [{"topic": t, "stance": "neutral"} for t in topics]
 
@@ -119,6 +120,7 @@ def parse_feed(channel_id: str) -> list[dict]:
             {
                 "video_id": video_id,
                 "title": title,
+                "description": str(e.get("summary") or e.get("media_description") or "")[:1000],
                 "source_url": link,
                 "thumbnail_url": thumb,
                 "published_at": published,
@@ -127,6 +129,8 @@ def parse_feed(channel_id: str) -> list[dict]:
                 "topic_stances": topic_stances,
             }
         )
+    if not rows:
+        raise ValueError(f"No usable video entries for {channel_id}")
     return rows
 
 
@@ -138,7 +142,15 @@ def main() -> None:
     channels: list[dict] = []
     videos: list[dict] = []
 
+    previous = json.loads(OUT_PATH.read_text(encoding="utf-8")) if OUT_PATH.is_file() else {}
+    previous_rows = {}
+    for row in previous.get("videos", []):
+        previous_rows.setdefault(row.get("channel_id"), []).append(row)
+    refreshed = 0
+
     for s in seeds:
+        if not s.get("active", True):
+            continue
         handle = s.get("handle")
         cid = s.get("channel_id")
         avatar = s.get("channel_avatar_url")
@@ -155,6 +167,8 @@ def main() -> None:
                 "channel_id": key_id,
                 "display_name": s.get("display_name") or handle or key_id,
                 "handle": handle,
+                "description": s.get("description", ""),
+                "short_name": s.get("short_name", ""),
                 "category_primary": s.get("category_primary", "macro"),
                 "channel_avatar_url": avatar,
             }
@@ -163,12 +177,22 @@ def main() -> None:
         if not cid:
             continue
 
-        feed_rows = parse_feed(cid)
+        try:
+            feed_rows = parse_feed(cid)
+            refreshed += 1
+        except (requests.RequestException, ValueError) as error:
+            feed_rows = previous_rows.get(cid, [])
+            print(f"RSS unavailable for {cid}: {error}. Retaining {len(feed_rows)} prior videos.")
+            if not feed_rows:
+                raise RuntimeError(f"First collection failed for {cid}") from error
         for row in feed_rows:
             row["channel_id"] = cid
             row["channel_name"] = row.get("channel_name") or s.get("display_name") or handle or cid
             row["channel_avatar_url"] = avatar
             videos.append(row)
+
+    if channels and not refreshed:
+        raise RuntimeError("No feeds refreshed; keeping the published snapshot")
 
     videos.sort(key=lambda x: str(x.get("published_at") or ""), reverse=True)
     topics = sorted({t for v in videos for t in (v.get("topics") or [])})

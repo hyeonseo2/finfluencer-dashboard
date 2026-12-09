@@ -4,9 +4,19 @@ on:
   schedule:
     - cron: "0 * * * *" # every hour (UTC)
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - sample_seed_channels.json
+      - scripts/build_pages_data.py
+      - .github/workflows/data-collection.yml
 
 permissions:
   contents: write
+
+concurrency:
+  group: pages-collection-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build-data:

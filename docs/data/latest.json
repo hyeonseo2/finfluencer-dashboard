@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:07:44.378686+00:00",
+  "generated_at": "2026-12-15T16:32:22.715430+00:00",
   "channels": [
     {
       "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
@@ -59,7 +59,6 @@
   "topics": [
     "bonds",
     "commodities",
-    "crypto",
     "dividends",
     "etf",
     "fx",
@@ -70,6 +69,151 @@
     "technology"
   ],
   "videos": [
+    {
+      "video_id": "THE8Axa7bHw",
+      "title": "[생방송]  PPI·G20 정상회의 ｜ 엔비디아, 아마존 AI 칩 대금 최대 1년 유예 ｜ 오라클 클라우드 깜짝 실적｜ -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=THE8Axa7bHw",
+      "thumbnail_url": "https://i1.ytimg.com/vi/THE8Axa7bHw/hqdefault.jpg",
+      "published_at": "2026-12-15T11:59:25+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "qrFvVRiT7BY",
+      "title": "결국 무언가 부러져야 이번 하락장 끝난다? 연준의 실수 반복될까",
+      "description": "⭐️소몽 2027 특강 오픈!\n불확실한 장세, 큰그림 보고 기회로 만들기 \nhttps://www.somonglounge.com/p/somong_landing",
+      "source_url": "https://www.youtube.com/watch?v=qrFvVRiT7BY",
+      "thumbnail_url": "https://i2.ytimg.com/vi/qrFvVRiT7BY/hqdefault.jpg",
+      "published_at": "2026-12-15T11:53:17+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "rZUIvZlkNd8",
+      "title": "[월가아재] 주가 하락해도 연준은 안 구해준다? 워시의 찜찜한 답변 | FOMC 리뷰",
+      "description": "개인 투자자를 위한 블룸버그, Valley AI를 소개합니다!\n기관 투자자만 보던 고급 데이터와 도구, 이제 개인도 마음껏 누리세요.\n지금 바로 시작하기:  https://valleyai.link/3as\n\n[Valley AI Expert의 핵심 기능]\n 프리미엄 뉴스: WSJ 한글판 라이선스 포함한 각종 뉴스, 그리고 실시간 속보\n 올인원 스마트 툴: 기업 가치평가, 거시경제 분석, 포트폴리오 관리, 퀀트 분석 등\n 커뮤니티: 건전한 투자를 지향하는 검증된 투자자들이 지식을 교류하는 고퀄리티 커뮤니티\n 교육과정: 초심자를 위한 눈높이 멘토링 강의\n 투자 전문 콘텐츠: 매월 3,000건의 분석 아티클\n\n투자의 레벨이 달라지는 경험, 지금 바로 확인하세요.\nhttps://valleyai.link/3as\n\n00:00 연준은 어디까지, 언제까지\n00:36 12 대 0 인상과 점도표\n02:51 성장과 물가 전망\n04:25 AI 투자 수요와 생산성\n05:56 주가 하락과 연준 풋\n08:16 트럼프 비판과 연준 독립성\n09:10 1월 인상 확률 85%\n12:13 과잉 긴축의 위험\n15:31 내년 말까지 두 번 더\n16:39 태스크포스와 RMP\n18:22 AI 자금 조달과 장기 금리\n20:26 한미 금리 차 1%포인트\n20:49 Valley Expert 가입 마감",
+      "source_url": "https://www.youtube.com/watch?v=rZUIvZlkNd8",
+      "thumbnail_url": "https://i3.ytimg.com/vi/rZUIvZlkNd8/hqdefault.jpg",
+      "published_at": "2026-12-15T09:55:30+00:00",
+      "channel_name": "월가아재의 과학적 투자",
+      "topics": [
+        "interest_rate"
+      ],
+      "topic_stances": [
+        {
+          "topic": "interest_rate",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "SDaRQ2ag2uo",
+      "title": "모두의 AI가 알려준 삼전닉스 내년 주가",
+      "description": "💡 2027경제전망 및 주목할 업종 오프라인특강\n     서울(1/17) : https://vo.la/KoCz6kH\n     부산(1/18) : https://vo.la/Z9uMN6A\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 연 2회 오프라인 특강 초대권\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=SDaRQ2ag2uo",
+      "thumbnail_url": "https://i4.ytimg.com/vi/SDaRQ2ag2uo/hqdefault.jpg",
+      "published_at": "2026-12-15T08:33:58+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "technology"
+      ],
+      "topic_stances": [
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "0Eg7nT_Msm4",
+      "title": "망하는 기업의 특징(ft.김성호 대표)",
+      "description": "#기업 #AI #조직 #경영 #운영 \n\n🚩『왜 일하는 방식인가』\n위기 때마다 길을 보여준\n김성호 저자의 10년 만의 신작!\nAX 시대, 조직과 개인의 생존을 결정하는 해법\n[교보문고] https://event.kyobobook.co.kr/funding/detail/723\n\n촬영날짜 : 2026년 12월  8일\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
+      "source_url": "https://www.youtube.com/watch?v=0Eg7nT_Msm4",
+      "thumbnail_url": "https://i1.ytimg.com/vi/0Eg7nT_Msm4/hqdefault.jpg",
+      "published_at": "2026-12-15T02:00:25+00:00",
+      "channel_name": "전인구경제연구소",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "MixYoV5GHSk",
+      "title": "【미국 증시 오늘의 요약】 흔들리는 연말 증시.. 산타 랠리는 올 수 있을까?   -  2026/12/14",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 14일 (월) 증시 요약\n02:25 26년 12월 15일 (화) 주요 일정",
+      "source_url": "https://www.youtube.com/watch?v=MixYoV5GHSk",
+      "thumbnail_url": "https://i2.ytimg.com/vi/MixYoV5GHSk/hqdefault.jpg",
+      "published_at": "2026-12-14T23:29:31+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "k5fIJd-9zMk",
+      "title": "[26년 12월 14일 월]  G20 정상회의 개최 ｜ 오라클 - 실적발표 (어닝콜) ｜ 트럼프, '인도와 무역협상 타결 근접' ｜ -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=k5fIJd-9zMk",
+      "thumbnail_url": "https://i4.ytimg.com/vi/k5fIJd-9zMk/hqdefault.jpg",
+      "published_at": "2026-12-14T23:07:14+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
     {
       "video_id": "j20BI5jMd7I",
       "title": "엔비디아 자금줄 뚝 끊긴다?  AI 약한고리 문제 결국 터질까",
@@ -108,26 +252,6 @@
         }
       ],
       "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
-      "channel_avatar_url": null
-    },
-    {
-      "video_id": "k5fIJd-9zMk",
-      "title": "[생방송]  G20 정상회의 개최 ｜ 오라클 - 실적발표 (어닝콜) ｜ 트럼프, '인도와 무역협상 타결 근접' ｜ -  오선의 미국 증시 라이브",
-      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
-      "source_url": "https://www.youtube.com/watch?v=k5fIJd-9zMk",
-      "thumbnail_url": "https://i4.ytimg.com/vi/k5fIJd-9zMk/hqdefault.jpg",
-      "published_at": "2026-12-14T11:59:31+00:00",
-      "channel_name": "오선의 미국 증시 라이브",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
       "channel_avatar_url": null
     },
     {
@@ -676,26 +800,6 @@
       "channel_avatar_url": null
     },
     {
-      "video_id": "1TgVkM_Ch54",
-      "title": "7월 삼전, 닉스 하락을 미리 예상했던 이유(ft.성승현 작가 1부)",
-      "description": "#삼성전자 #sk하이닉스 #주식 #주식투자 #주식전망 #폭락장 #하락장 #주식차트 #주식차트보는법 #주식분석 \n\n🚩 《성승현의 캔들차트 5대 분석기법》신간 도서 바로가기\nhttps://vo.la/cpe3osA\n\n성승현 저자 특별 강연 (서울)\nhttps://vo.la/koUijRD\n\n성승현 저자 특별 강연 (부산)\nhttps://vo.la/fWY1Gvf\n\n성승현 저자 첫 번째 저서\nhttps://vo.la/OSsg15i\n\n촬영날짜 : 2026년 12월 01일\n\n00:00 인트로\n00:52 7월에 삼전과 하이닉스를 폭락하는 주장을 하게 된 근거\n02:56 폭락 차트를 만났을 때 매도하는 방법\n05:45 상승추세로 전환 될때 나오는 시그널\n08:09 차트에서 보는 것\n09:52 보조지표를 안 보는 이유\n11:19 하방추세지만 괜찮은 차트를 가진 기업들\n12:45 증권사들 마다의 캔들 차이\n14:56 나스닥 차트 분석\n17:17 가짜 뉴스로 인한 차트 혼동\n18:54 제일 중요한 건 매도인 이유\n19:56 상승 추세를 타는 방법\n22:18 데일리하게 투자할 때 쓰는 방법\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
-      "source_url": "https://www.youtube.com/watch?v=1TgVkM_Ch54",
-      "thumbnail_url": "https://i2.ytimg.com/vi/1TgVkM_Ch54/hqdefault.jpg",
-      "published_at": "2026-12-08T10:42:37+00:00",
-      "channel_name": "전인구경제연구소",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
-      "channel_avatar_url": null
-    },
-    {
       "video_id": "yPEidNz9F2Y",
       "title": "배당만 보던 시대는 끝났습니다! 자사주 매입까지 챙기는 국내 ETF 7종 총정리",
       "description": "배당과 자사주 매입을 함께 반영하는 국내 주주환원 고배당·액티브 ETF 7종의 운용 전략과 구성종목, 실부담비율, 수익률을 한눈에 비교해 드립니다.\n\n*영상의 내용은 단순 참고용이며 최종 투자 판단과 책임은 투자자 본인에게 있습니다.",
@@ -718,31 +822,6 @@
         }
       ],
       "channel_id": "UCHxryK4EYnObQeoT76smC9A",
-      "channel_avatar_url": null
-    },
-    {
-      "video_id": "tgu1rfKxE5c",
-      "title": "비트코인 AI 해킹 공포 진짜 현실이 될까? (ft.이지민 대표 1부)",
-      "description": "#이지민 #비트코인 #비트코인폭락 #AI해킹 #양자컴퓨터 #스테이블코인 #가상자산 #암호화폐 #코인시장\n\n촬영날짜: 2026년 12월 07일\n\n💡 월 멤버십 가입하면 이 혜택을 모두 드립니다!\n🔗 링크: https://vo.la/VK3avbJ\n◾️ 월 멤버십 강의 & 실전 포트폴리오\n◾️ 무료 특강 & PDF 받기\n◾️ 실시간 경제 시황 텔레그램\n\n✉️ 출연 및 광고·강연 문의\n◾️ 이메일: dodarimedia@naver.com\n\n#전인구 #전인구경제연구소 #2026경제전망 #트럼프 #미국 #환율 #달러 #금리 #경제 #나스닥 #미국주식 #코스피 #실적 #주식 #투자 #금 #재테크 #자산배분",
-      "source_url": "https://www.youtube.com/watch?v=tgu1rfKxE5c",
-      "thumbnail_url": "https://i1.ytimg.com/vi/tgu1rfKxE5c/hqdefault.jpg",
-      "published_at": "2026-12-08T00:50:20+00:00",
-      "channel_name": "전인구경제연구소",
-      "topics": [
-        "technology",
-        "crypto"
-      ],
-      "topic_stances": [
-        {
-          "topic": "technology",
-          "stance": "neutral"
-        },
-        {
-          "topic": "crypto",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCznImSIaxZR7fdLCICLdgaQ",
       "channel_avatar_url": null
     },
     {
@@ -769,31 +848,6 @@
         },
         {
           "topic": "interest_rate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
-      "channel_avatar_url": null
-    },
-    {
-      "video_id": "Ajhva8O2qG0",
-      "title": "[26년 12월 07일 월]  테슬라, 스페이스X와의 합병 논의 종료 ｜엔비디아, 분기보고서 제출 연기 ｜미 증시, 23시간 거래 시대 개막 ｜  -  오선의 미국 증시 라이브",
-      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
-      "source_url": "https://www.youtube.com/watch?v=Ajhva8O2qG0",
-      "thumbnail_url": "https://i2.ytimg.com/vi/Ajhva8O2qG0/hqdefault.jpg",
-      "published_at": "2026-12-07T22:36:55+00:00",
-      "channel_name": "오선의 미국 증시 라이브",
-      "topics": [
-        "stocks",
-        "technology"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "technology",
           "stance": "neutral"
         }
       ],
@@ -858,31 +912,6 @@
         }
       ],
       "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
-      "channel_avatar_url": null
-    },
-    {
-      "video_id": "VrbB7xYGSvg",
-      "title": "【미국 증시 오늘의 요약】엔비디아 7.8% 급락에 분기보고서(10-Q) 연기까지…  -  2026/12/04",
-      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 04일 (금) 증시 요약",
-      "source_url": "https://www.youtube.com/watch?v=VrbB7xYGSvg",
-      "thumbnail_url": "https://i3.ytimg.com/vi/VrbB7xYGSvg/hqdefault.jpg",
-      "published_at": "2026-12-04T23:35:22+00:00",
-      "channel_name": "오선의 미국 증시 라이브",
-      "topics": [
-        "stocks",
-        "technology"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "technology",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
       "channel_avatar_url": null
     },
     {
@@ -1351,31 +1380,6 @@
       "channel_avatar_url": null
     },
     {
-      "video_id": "6amgLtc9IgU",
-      "title": "나스닥-20%, 엔비디아 -48% 극단적 공포 구간에 진입한 증시, 기회일까",
-      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)\nhttps://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
-      "source_url": "https://www.youtube.com/watch?v=6amgLtc9IgU",
-      "thumbnail_url": "https://i3.ytimg.com/vi/6amgLtc9IgU/hqdefault.jpg",
-      "published_at": "2026-11-23T13:02:23+00:00",
-      "channel_name": "소수몽키",
-      "topics": [
-        "stocks",
-        "technology"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "technology",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
-      "channel_avatar_url": null
-    },
-    {
       "video_id": "Q0bSxAG_pTI",
       "title": "다들 바닥이라더니 주가는 왜 또 폭락했나? (박종훈의 지식한방)",
       "description": "✉️ 강연 및 협업 문의\neconopunch@gmail.com\n\n클로드를 만든 앤스로픽이 사상 최대 규모로 상장한 날, 미국 증시는 왜 떨어졌을까요?\n역사적인 상장 사례를 통해, 새 주식을 살 돈이 어디서 왔고 어떤 주식이 밀렸는지 살펴봅니다.\n앤스로픽 주식을 직접 사지 않아도, 지수 편입을 통해 내 ETF에 담길 수 있는 이유까지 짚어봅니다.\n\n※ 본 영상은 경제와 금융시장에 대한 이해를 돕기 위한 교육·정보 콘텐츠입니다.\n본 채널 운영자는 금융위원회에 신고한 유사투자자문업자이며, 정식 금융투자업자가 아닙니다.\n개별 투자상담이나 투자자의 자금 운용은 할 수 없습니다.\n금융투자상품에 투자하면 원금 손실이 발생할 수 있으며, 그 손실은 투자자 본인에게 귀속됩니다.",
@@ -1593,26 +1597,6 @@
         }
       ],
       "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
-      "channel_avatar_url": null
-    },
-    {
-      "video_id": "G-nU0m4athY",
-      "title": "[월가아재] 역사상 최대의 상장, 앤트로픽 상장에 대한 모든 것 | 11월 12일 월가아재 특강",
-      "description": "역사상 최대의 상장, 앤트로픽 상장에 대한 모든 것 | 11월 12일 월가아재 특강 (11/12)\n지금 바로 확인하기: https://valleyai.link/anthropic\n \nClaude를 만드는 앤트로픽이 증권신고서를 냈습니다.\n곧 공모가 범위가 나오고, 보도대로라면 이달 안에 거래가 시작됩니다.\n헤드라인만 보고 넘기기엔 아까운 이슈, 신고서 원문으로 함께 짚어 보겠습니다.\n\n[11/12 라이브 특강 구성]\n 1부 - 신고서 핵심: 비싼 주가를 설득해야 하는데 신고서는 담백하다? 앤트로픽이 정말 신경 쓰는 부분\n 2부 - 가격: 월가 전문가들의 진단은 왜 정반대로 엇갈릴까? 각자 무엇을 믿고 있나?\n 3부 - 내 AI 주식: 앤트로픽이 잘되면, 내가 들고 있는 AI 주식에도 좋은 소식일까?\n\n[이번 특강이 다른 이유]\n 원문 분석: 증권신고서 전문을 한 줄 한 줄 직접 읽고 정리한 리포트 기반\n 라이브 Q&amp;A: 밸리 회원 대상 실시간 진행\n 밸리 독점: 유튜브에는 1부만, 2부와 3부는 밸리에서만 공개\n\n일시: 2026년 11월 12일 (수) 오후 7시\n참여: Valley 회원 대상 라이브\n신청하기: https://valleyai.link/anthropic\n\nAI 한복판에 있는 회사가 처음으로 가격을 정하는 순간, 찬찬히 함께 살펴보겠습니다.",
-      "source_url": "https://www.youtube.com/watch?v=G-nU0m4athY",
-      "thumbnail_url": "https://i4.ytimg.com/vi/G-nU0m4athY/hqdefault.jpg",
-      "published_at": "2026-11-06T11:39:59+00:00",
-      "channel_name": "월가아재의 과학적 투자",
-      "topics": [
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "macro",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCpqD9_OJNtF6suPpi6mOQCQ",
       "channel_avatar_url": null
     },
     {

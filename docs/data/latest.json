@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:00:54.520441+00:00",
+  "generated_at": "2026-12-18T17:31:59.243353+00:00",
   "channels": [
     {
       "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
@@ -68,6 +68,26 @@
     "technology"
   ],
   "videos": [
+    {
+      "video_id": "Xpm7R3a-xcs",
+      "title": "[생방송]  사상 최대 '세 마녀의 날' 옵션 만기｜ 소비자심리지수, 기대인플레이션 ｜ 마이크론, 호실적에도 주가 하락｜ -  오선의 미국 증시 라이브",
+      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
+      "source_url": "https://www.youtube.com/watch?v=Xpm7R3a-xcs",
+      "thumbnail_url": "https://i1.ytimg.com/vi/Xpm7R3a-xcs/hqdefault.jpg",
+      "published_at": "2026-12-18T11:58:55+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
+      "channel_avatar_url": null
+    },
     {
       "video_id": "9KWpPGK6VnE",
       "title": "삼전, 닉스 자사주 매수 올해 많이 못 한 이유(ft.최윤정 회계사 1부)",
@@ -777,31 +797,6 @@
         },
         {
           "topic": "interest_rate",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
-      "channel_avatar_url": null
-    },
-    {
-      "video_id": "v4ECl_IQESE",
-      "title": "[26년 12월 10일 목]   소비자물가지수(CPI)｜ 젠슨 황 CEO, 비공개 청문회 ｜엔스케일, 자금난에 데이터센터 건설 일시 중단｜  -  오선의 미국 증시 라이브",
-      "description": "오선이 만든 투자 웹/앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n\n-  빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app",
-      "source_url": "https://www.youtube.com/watch?v=v4ECl_IQESE",
-      "thumbnail_url": "https://i3.ytimg.com/vi/v4ECl_IQESE/hqdefault.jpg",
-      "published_at": "2026-12-10T22:39:28+00:00",
-      "channel_name": "오선의 미국 증시 라이브",
-      "topics": [
-        "stocks",
-        "macro"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "macro",
           "stance": "neutral"
         }
       ],

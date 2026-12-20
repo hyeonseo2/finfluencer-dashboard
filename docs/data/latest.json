@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:56:53.402698+00:00",
+  "generated_at": "2026-12-20T17:08:41.617253+00:00",
   "channels": [
     {
       "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
@@ -68,31 +68,6 @@
     "technology"
   ],
   "videos": [
-    {
-      "video_id": "UfVkC8ad44M",
-      "title": "비관론자까지 돌아섰다, 증시 반등 이끌 주식들/AI 못 믿는 시대, 아날로그가 다시 뜬다?/2027 월가 전망 총정리, 주목할 주식은",
-      "description": "⭐️소몽 2027 특강 오픈!\n2027 주도주와 메인 키워드 미리 파악하기!\nhttps://www.somonglounge.com/p/somong_landing\n\n\n🏆소몽 입문반 강의★\n🌟미국 주식 시작할 때 반드시 알아야 할 핵심 정보부터, \n실전 매매에 필요한 알짜 노하우까지 아낌없이 담았습니다!\n📌[소몽의 미국주식 베이직클래스] 신청하러가기\nhttps://us-campus.co.kr/products/academy237",
-      "source_url": "https://www.youtube.com/watch?v=UfVkC8ad44M",
-      "thumbnail_url": "https://i2.ytimg.com/vi/UfVkC8ad44M/hqdefault.jpg",
-      "published_at": "2026-12-20T10:43:57+00:00",
-      "channel_name": "소수몽키",
-      "topics": [
-        "stocks",
-        "technology"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        },
-        {
-          "topic": "technology",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
-      "channel_avatar_url": null
-    },
     {
       "video_id": "nIhILz_x8Qc",
       "title": "산타랠리 온다고? 그런데 딱 하나만 걸린다 (박종훈의 지식한방)",
@@ -1407,6 +1382,26 @@
       "topic_stances": [
         {
           "topic": "stocks",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UCC3yfxS5qC6PCwDzetUuEWg",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "FoZGuT5uAO4",
+      "title": "갑자기 생필품 패닉 바잉에 들어간 미국인들? 음모론일까 경고 신호일까",
+      "description": "🌟[모집중!]매일 수시로 소몽 코멘트/자료 받아보고 싶다면?\n🔮소수의견 구독하기(26년 4분기, 10월~)https://naver.me/x3cR96Yl\n\n🏆[입문] 소몽의 [미국주식 베이직클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy237\n\n🌟[실전] 소몽의 실전 투자 노하우를 담은 \n[미국주식 마스터클래스] 신청하러 가기\nhttps://us-campus.co.kr/products/academy177\n\n🐵비즈니스/협업 문의somongmanager@gmail.com\n⚠️소수몽키 공식 채널 외 별도의 '리딩방' 및 'SNS'를 운영하지 않습니다\n사칭에 절대 유의하시기 바랍니다⚠️",
+      "source_url": "https://www.youtube.com/watch?v=FoZGuT5uAO4",
+      "thumbnail_url": "https://i3.ytimg.com/vi/FoZGuT5uAO4/hqdefault.jpg",
+      "published_at": "2026-11-25T11:54:28+00:00",
+      "channel_name": "소수몽키",
+      "topics": [
+        "macro"
+      ],
+      "topic_stances": [
+        {
+          "topic": "macro",
           "stance": "neutral"
         }
       ],

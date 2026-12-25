@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:55:54.850220+00:00",
+  "generated_at": "2026-12-25T10:05:32.573895+00:00",
   "channels": [
     {
       "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
@@ -106,6 +106,36 @@
         }
       ],
       "channel_id": "UCOB62fKRT7b73X7tRxMuN2g",
+      "channel_avatar_url": null
+    },
+    {
+      "video_id": "COPtdXP1Z9o",
+      "title": "【미국 증시 오늘의 요약】  산타 랠리 첫날, 미 증시 상승…트럼프, 반도체 수출 규제안 서명 예고  -  2026/12/24",
+      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 24일 (목) 증시 요약",
+      "source_url": "https://www.youtube.com/watch?v=COPtdXP1Z9o",
+      "thumbnail_url": "https://i4.ytimg.com/vi/COPtdXP1Z9o/hqdefault.jpg",
+      "published_at": "2026-12-24T23:00:03+00:00",
+      "channel_name": "오선의 미국 증시 라이브",
+      "topics": [
+        "stocks",
+        "technology",
+        "policy"
+      ],
+      "topic_stances": [
+        {
+          "topic": "stocks",
+          "stance": "neutral"
+        },
+        {
+          "topic": "technology",
+          "stance": "neutral"
+        },
+        {
+          "topic": "policy",
+          "stance": "neutral"
+        }
+      ],
+      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
       "channel_avatar_url": null
     },
     {
@@ -836,26 +866,6 @@
         }
       ],
       "channel_id": "UCHxryK4EYnObQeoT76smC9A",
-      "channel_avatar_url": null
-    },
-    {
-      "video_id": "eSBa7CLx9Z4",
-      "title": "【미국 증시 오늘의 요약】 드디어 반등한 미국 증시…이번엔 다를까?   -  2026/12/16",
-      "description": "오선이 만든 투자 앱 'SAVE' 출시!! 100% 무료?!?\n이제  투자의 모든 소식, 이제 한곳 에서!!\n\n빠른 투자 속보와 맞춤 알림, 경제지표 캘린더까지 한곳에서!\n\n- 웹사이트: https://saveticker.com/\n- 애플 앱 스토어: https://apps.apple.com/kr/app/id6751139540\n- 구글 플레이 스토어: https://play.google.com/store/apps/details?id=com.savenews.app\n\n#미국주식 #비트코인 #해외선물 #암호화폐 \n\n--------------------------------------------------------------------------------------------------------------------------\n\n타임라인\n\n00:00 26년 12월 16일 (수) 증시 요약\n02:53 26년 12월 17일 (목) 주요 일정",
-      "source_url": "https://www.youtube.com/watch?v=eSBa7CLx9Z4",
-      "thumbnail_url": "https://i2.ytimg.com/vi/eSBa7CLx9Z4/hqdefault.jpg",
-      "published_at": "2026-12-16T22:55:16+00:00",
-      "channel_name": "오선의 미국 증시 라이브",
-      "topics": [
-        "stocks"
-      ],
-      "topic_stances": [
-        {
-          "topic": "stocks",
-          "stance": "neutral"
-        }
-      ],
-      "channel_id": "UC_JJ_NhRqPKcIOj5Ko3W_3w",
       "channel_avatar_url": null
     },
     {
